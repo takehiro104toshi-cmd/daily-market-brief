@@ -8,11 +8,11 @@
 **日経平均の直近値は59,944.73円（前日比 -1,665.17 (-2.70%)）。**
 
 ## 2. 岡三ストラテジスト視点　★★★★★
-**OpenAI tells employees it must ‘lean into the pressures’ of being public company** ★★★☆☆
+**Foxconn November revenue jumps 49% as AI demand drives record sales** ★★★☆☆
 「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
 恩恵: 該当なし ／ 悪影響: 該当なし
 
-**Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears** ★★★☆☆
+**OpenAI tells employees it must ‘lean into the pressures’ of being public company** ★★★☆☆
 「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
 恩恵: 該当なし ／ 悪影響: 該当なし
 
@@ -63,8 +63,8 @@ Stock Intelligence（ソニーグループ／6758.T）: 関連テーマ5件・�
 ### 📅 Long-term Strategy ★★★★☆
 半年〜10年の時間軸で、どのテーマをどの時間軸で見るべきかを整理するブロックです。
 
-半年: AI、サイバーセキュリティ、金利、為替、広告、建設
-1年: AI、サイバーセキュリティ、金利、為替、広告、建設
+半年: AI、サイバーセキュリティ、金利、為替、広告
+1年: AI、サイバーセキュリティ、金利、為替、広告
 3年: AI、半導体、電力、防衛、資源
 5年: AI、半導体、電力、防衛、資源
 10年: AI、半導体、電力、防衛、資源

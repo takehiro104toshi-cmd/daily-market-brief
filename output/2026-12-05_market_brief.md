@@ -40,8 +40,8 @@
 ## 📱 今日の5分要約
 
 ■今日の結論: 本日の相場は強気40%・普通-5%・弱気65%と見立てています。
-■重要ニュース3件: OpenAI tells employees it must ‘lean into the pressures’ of being public company／Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears／World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth
-■注目テーマ3つ: AI／円…
+■重要ニュース3件: Foxconn November revenue jumps 49% as AI demand drives record sales／OpenAI tells employees it must ‘lean into the pressures’ of being public company／World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth
+■注目テーマ…
 
 ---
 ## 1. 今日の結論　★★★★★
@@ -51,7 +51,7 @@
 
 ---
 ## 2. AI Executive Summary　★★★★★
-### 1. 「OpenAI tells employees it must ‘lean into the pressures’ of being public company」（CNBC Top News）　★★★★★
+### 1. 「Foxconn November revenue jumps 49% as AI demand drives record sales」（Investing.com News）　★★★★★
 - **理由（AI分析）:** テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
 - **日本株への影響（AI分析）:** ソフトバンクグループ・日本電信電話など「情報通信・生成AI」関連銘柄の材料として意識されています。
 - **ドル円への影響（AI分析）:** 為替への直接的な影響は限定的とみられます。
@@ -59,7 +59,7 @@
 - **恩恵銘柄:** 該当なし ／ **悪影響銘柄:** 該当なし
 - **営業トーク:** 「「情報通信・生成AI」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
 
-### 2. 「Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears」（Bloomberg Markets(見出し)）　★★★★★
+### 2. 「OpenAI tells employees it must ‘lean into the pressures’ of being public company」（CNBC Top News）　★★★★★
 - **理由（AI分析）:** テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
 - **日本株への影響（AI分析）:** ソフトバンクグループ・日本電信電話など「情報通信・生成AI」関連銘柄の材料として意識されています。
 - **ドル円への影響（AI分析）:** 為替への直接的な影響は限定的とみられます。
@@ -77,8 +77,8 @@
 
 ---
 ## 3. 岡三ストラテジスト視点　★★★★★
-### 1. OpenAI tells employees it must ‘lean into the pressures’ of being public company　★★★☆☆
-- **ニュース:** 「OpenAI tells employees it must ‘lean into the pressures’ of being public company」（CNBC Top News）
+### 1. Foxconn November revenue jumps 49% as AI demand drives record sales　★★★☆☆
+- **ニュース:** 「Foxconn November revenue jumps 49% as AI demand drives record sales」（Investing.com News）
 - **岡三ストラテジストならどう見るか:** 「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
 - **重要テーマ:** AI
 - **関連セクター:** 情報通信・生成AI
@@ -87,8 +87,8 @@
 - **営業で話すポイント:** 「「情報通信・生成AI」関連の値動きを確認しておきたい局面です。」
 - **重要度内訳（8軸）:** 市場インパクト2 ／ 継続性5 ／ 営業利用価値3 ／ 日本株影響度3 ／ 米国株影響度1 ／ 個別株へ展開できるか1 ／ テーマ株へ展開できるか3 ／ 今後数週間重要か5
 
-### 2. Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears　★★★☆☆
-- **ニュース:** 「Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears」（Bloomberg Markets(見出し)）
+### 2. OpenAI tells employees it must ‘lean into the pressures’ of being public company　★★★☆☆
+- **ニュース:** 「OpenAI tells employees it must ‘lean into the pressures’ of being public company」（CNBC Top News）
 - **岡三ストラテジストならどう見るか:** 「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
 - **重要テーマ:** AI
 - **関連セクター:** 情報通信・生成AI
@@ -107,17 +107,7 @@
 - **営業で話すポイント:** 「「情報通信・生成AI」関連の値動きを確認しておきたい局面です。」
 - **重要度内訳（8軸）:** 市場インパクト2 ／ 継続性5 ／ 営業利用価値3 ／ 日本株影響度3 ／ 米国株影響度1 ／ 個別株へ展開できるか1 ／ テーマ株へ展開できるか3 ／ 今後数週間重要か5
 
-### 4. Boris VujÄiÄ: The AI opportunity for the euro area and the ECB　★★★☆☆
-- **ニュース:** 「Boris VujÄiÄ: The AI opportunity for the euro area and the ECB」（ECB Press Releases）
-- **岡三ストラテジストならどう見るか:** 「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
-- **重要テーマ:** AI
-- **関連セクター:** 情報通信・生成AI
-- **恩恵銘柄:** 該当なし
-- **悪影響銘柄:** 該当なし
-- **営業で話すポイント:** 「「情報通信・生成AI」関連の値動きを確認しておきたい局面です。」
-- **重要度内訳（8軸）:** 市場インパクト2 ／ 継続性5 ／ 営業利用価値3 ／ 日本株影響度3 ／ 米国株影響度1 ／ 個別株へ展開できるか1 ／ テーマ株へ展開できるか3 ／ 今後数週間重要か5
-
-### 5. 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む　★★★☆☆
+### 4. 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む　★★★☆☆
 - **ニュース:** 「米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む」（NHKニュース 経済）
 - **岡三ストラテジストならどう見るか:** 金利上昇は金融機関の利ざや改善に追い風となる一方、グロース株には割引率上昇を通じた逆風となりやすい
 - **重要テーマ:** 金融政策
@@ -126,6 +116,16 @@
 - **悪影響銘柄:** ソフトバンクグループ、日本電信電話、リクルートホールディングス、Microsoft、Amazon、Alphabet、Meta Platforms、Palantir、Apple
 - **営業で話すポイント:** 「三菱UFJフィナンシャル・グループなどには追い風、ソフトバンクグループ、日本電信電話などには逆風が意識されやすい局面とお伝えできます。」
 - **重要度内訳（8軸）:** 市場インパクト2 ／ 継続性3 ／ 営業利用価値4 ／ 日本株影響度3 ／ 米国株影響度2 ／ 個別株へ展開できるか5 ／ テーマ株へ展開できるか5 ／ 今後数週間重要か3
+
+### 5. TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech　★★☆☆☆
+- **ニュース:** 「TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech」（CNBC Top News）
+- **岡三ストラテジストならどう見るか:** 「特定テーマなし」というテーマの一環として、「特定業種なし」関連への波及が意識されやすいニュースと考えられます。
+- **重要テーマ:** 特定テーマなし
+- **関連セクター:** 特定業種なし
+- **恩恵銘柄:** 該当なし
+- **悪影響銘柄:** 該当なし
+- **営業で話すポイント:** 「「特定業種なし」関連の値動きを確認しておきたい局面です。」
+- **重要度内訳（8軸）:** 市場インパクト3 ／ 継続性1 ／ 営業利用価値5 ／ 日本株影響度1 ／ 米国株影響度1 ／ 個別株へ展開できるか1 ／ テーマ株へ展開できるか1 ／ 今後数週間重要か1
 
 ---
 ## 4. Future Intelligence Engine　★★★★★
@@ -221,8 +221,8 @@
   本日の関連見出し: 0件／インバウンド需要の拡大は旅行・宿泊・小売など関連業種への追い風となりやすいが、本watchlistには直接該当する銘柄がありません
 - **住宅** ★☆☆☆☆（フェーズ: 減速期 ／ 継続性: 限定的）
   本日の関連見出し: 0件／建設・住宅関連の投資拡大は、電気工事・設備工事を手掛ける企業の受注環境改善につながりやすい
-- **建設** ★★☆☆☆（フェーズ: 黎明期 ／ 継続性: 中程度）
-  本日の関連見出し: 1件／建設・住宅関連の投資拡大は、電気工事・設備工事を手掛ける企業の受注環境改善につながりやすい
+- **建設** ★☆☆☆☆（フェーズ: 減速期 ／ 継続性: 限定的）
+  本日の関連見出し: 0件／建設・住宅関連の投資拡大は、電気工事・設備工事を手掛ける企業の受注環境改善につながりやすい
 - **インバウンド** ★☆☆☆☆（フェーズ: 減速期 ／ 継続性: 限定的）
   本日の関連見出し: 0件／インバウンド需要の拡大は旅行・宿泊・小売など関連業種への追い風となりやすいが、本watchlistには直接該当する銘柄がありません
 
@@ -281,7 +281,7 @@
 - **旅行**: 15/100（減速）— 既存の因果チェーン（causal_rules）にも該当します、Future Intelligenceのテーマ評価は★☆☆☆☆・減速期です。
 - **住宅**: 30/100（横ばい）— 既存の因果チェーン（causal_rules）にも該当します、関連セクター・関連銘柄も確認できるため、サプライチェーンへの波及も期待しやすいと考えられます、Future Intelligenceのテーマ評価は★☆☆☆☆・減速期です。
   関連セクター: 電力・インフラ ／ 関連銘柄: きんでん、日立製作所
-- **建設**: 36/100（横ばい）— 本日1件の関連見出しが確認されています、既存の因果チェーン（causal_rules）にも該当します、関連セクター・関連銘柄も確認できるため、サプライチェーンへの波及も期待しやすいと考えられます、Future Intelligenceのテーマ評価は★★☆☆☆・黎明期です。
+- **建設**: 30/100（横ばい）— 既存の因果チェーン（causal_rules）にも該当します、関連セクター・関連銘柄も確認できるため、サプライチェーンへの波及も期待しやすいと考えられます、Future Intelligenceのテーマ評価は★☆☆☆☆・減速期です。
   関連セクター: 電力・インフラ ／ 関連銘柄: きんでん、日立製作所
 - **インバウンド**: 15/100（減速）— 既存の因果チェーン（causal_rules）にも該当します、Future Intelligenceのテーマ評価は★☆☆☆☆・減速期です。
 
@@ -521,12 +521,12 @@
   競争環境: AI分析: きんでん、日立製作所など、関連銘柄として意識される企業を中心とした競争環境にあると考えられます。 ／ 参入障壁: AI分析: 電力・インフラなど関連業種の設備・技術・供給網が参入障壁になりやすいと考えられます。
   主なリスク: 分析材料不足: リスク要因を推定できる材料が確認できていません。
   判断根拠: causal_rules一致、サプライチェーン波及（恩恵銘柄）の確認
-- **建設**［AI分析］（現在フェーズ: 黎明期）
-  市場ステージ: AI分析: 現在のフェーズは「黎明期」と推定されます。建設・住宅関連の投資拡大は、電気工事・設備工事を手掛ける企業の受注環境改善につながりやすい
-  普及状況: AI分析: 話題化が始まっている段階で、実際の普及状況を示す材料はまだ限定的と考えられます。
+- **建設**［AI分析］（現在フェーズ: 減速期）
+  市場ステージ: AI分析: 現在のフェーズは「減速期」と推定されます。建設・住宅関連の投資拡大は、電気工事・設備工事を手掛ける企業の受注環境改善につながりやすい
+  普及状況: 分析材料不足: 普及状況を推定できる材料が確認できていません。
   競争環境: AI分析: きんでん、日立製作所など、関連銘柄として意識される企業を中心とした競争環境にあると考えられます。 ／ 参入障壁: AI分析: 電力・インフラなど関連業種の設備・技術・供給網が参入障壁になりやすいと考えられます。
   主なリスク: 分析材料不足: リスク要因を推定できる材料が確認できていません。
-  判断根拠: causal_rules一致、本日の関連見出し1件、サプライチェーン波及（恩恵銘柄）の確認
+  判断根拠: causal_rules一致、サプライチェーン波及（恩恵銘柄）の確認
 - **インバウンド**［AI分析］（現在フェーズ: 減速期）
   市場ステージ: AI分析: 現在のフェーズは「減速期」と推定されます。インバウンド需要の拡大は旅行・宿泊・小売など関連業種への追い風となりやすいが、本watchlistには直接該当する銘柄がありません
   普及状況: 分析材料不足: 普及状況を推定できる材料が確認できていません。
@@ -844,17 +844,17 @@
 - 関連テーマ: 建設、金利
 - Catalyst［AI分析］: causal_rulesが示す押し上げ要因: 建設・住宅関連の投資拡大は、電気工事・設備工事を手掛ける企業の受注環境改善につながりやすい／電力・インフラへの設備投資・需要拡大が続くこと
 - Risk［AI分析］: 一過性の話題に留まり、構造的テーマとして定着しない可能性／テーマの成熟・鈍化に伴う材料出尽くし感／金利動向・規制動向など外部環境の変化
-- Confidence: 25%
-  根拠: causal_rules一致、Sector Ranking該当、サプライチェーン解決
+- Confidence: 20%
+  根拠: causal_rules一致、サプライチェーン解決
 
 ##### 建設
-- Momentum: 36/100（横ばい）
-- Lifecycle: 黎明期 ／ 継続性: 中程度
+- Momentum: 30/100（横ばい）
+- Lifecycle: 減速期 ／ 継続性: 限定的
 - 関連テーマ: 住宅、電力
 - Catalyst［AI分析］: causal_rulesが示す押し上げ要因: 建設・住宅関連の投資拡大は、電気工事・設備工事を手掛ける企業の受注環境改善につながりやすい／電力・インフラへの設備投資・需要拡大が続くこと
-- Risk［AI分析］: 一過性の話題に留まり、構造的テーマとして定着しない可能性／金利動向・規制動向など外部環境の変化
-- Confidence: 33%
-  根拠: ニュースあり、causal_rules一致、Sector Ranking該当、サプライチェーン解決
+- Risk［AI分析］: 一過性の話題に留まり、構造的テーマとして定着しない可能性／テーマの成熟・鈍化に伴う材料出尽くし感／金利動向・規制動向など外部環境の変化
+- Confidence: 20%
+  根拠: causal_rules一致、サプライチェーン解決
 
 ##### インバウンド
 - Momentum: 15/100（減速）
@@ -966,7 +966,7 @@
 - ★☆☆☆☆ **決済**（減速期）
 - ★☆☆☆☆ **旅行**（減速期）
 - ★☆☆☆☆ **住宅**（減速期）
-- ★★☆☆☆ **建設**（黎明期）
+- ★☆☆☆☆ **建設**（減速期）
 - ★☆☆☆☆ **インバウンド**（減速期）
 
 ### 📈 Stock Intelligence ★★★★★
@@ -1572,8 +1572,8 @@
 > 半年〜10年の時間軸で、どのテーマをどの時間軸で見るべきかを整理するブロックです。
 
 #### 中長期テーマ
-- **半年:** AI、サイバーセキュリティ、金利、為替、広告、建設
-- **1年:** AI、サイバーセキュリティ、金利、為替、広告、建設
+- **半年:** AI、サイバーセキュリティ、金利、為替、広告
+- **1年:** AI、サイバーセキュリティ、金利、為替、広告
 - **3年:** AI、半導体、電力、防衛、資源
 - **5年:** AI、半導体、電力、防衛、資源
 - **10年:** AI、半導体、電力、防衛、資源
@@ -1664,18 +1664,6 @@
 - **監視指標:** Theme Momentum Scoreの推移、関連ニュース件数の変化
 - **崩れる条件［AI分析］:** 一過性の話題に留まり、構造的テーマとして定着しない可能性、金利動向・規制動向など外部環境の変化
 - **投資仮説まとめ:** 広告 → causal_rulesが示す押し上げ要因: クラウド・スマートフォン関連需要の拡大は、プラットフォーム企業や半導体需要への波及につながりやすい → 情報通信・生成AI、半導体・電子部品への設備投資・需要拡大が続くこと → SaaS・AIへの波及 → 関連需要の増加を通じて、収益機会につながる可能性があると考えられます（将来の株価・業績を保証するものではありません）
-
-##### 建設（Confidence 33%・Momentum 36/100）
-- **現在何が起きているか:** 本日1件の関連見出しが確認されています、既存の因果チェーン（causal_rules）にも該当します、関連セクター・関連銘柄も確認できるため、サプライチェーンへの波及も期待しやすいと考えられます、Future Intelligenceのテーマ評価は★★☆☆☆・黎明期です。
-- **今後起こりそうな変化［AI分析］:** Catalyst「causal_rulesが示す押し上げ要因: 建設・住宅関連の投資拡大は、電気工事・設備工事を手掛ける企業の受注環境改善につながりやすい」が実現する場合、「建設」関連の需要・物色が広がりやすくなる可能性があります（既存シグナルの機械的な整理であり、断定ではありません）。
-- **恩恵を受ける業界:** 電力・インフラ
-- **恩恵企業:** きんでん、日立製作所
-- **二次的恩恵企業（関連テーマ経由）:** 該当なし
-- **まだ注目されにくい企業（因果チェーン2段階先）:** 三菱UFJフィナンシャル・グループ、東京エレクトロン、ニデック、ソニーグループ、NVIDIA
-- **投資期間:** 半年・1年
-- **監視指標:** Theme Momentum Scoreの推移、関連ニュース件数の変化、電力需給
-- **崩れる条件［AI分析］:** 一過性の話題に留まり、構造的テーマとして定着しない可能性、金利動向・規制動向など外部環境の変化
-- **投資仮説まとめ:** 建設 → causal_rulesが示す押し上げ要因: 建設・住宅関連の投資拡大は、電気工事・設備工事を手掛ける企業の受注環境改善につながりやすい → 電力・インフラへの設備投資・需要拡大が続くこと → 住宅・電力への波及 → 関連需要の増加を通じて、収益機会につながる可能性があると考えられます（将来の株価・業績を保証するものではありません）
 
 ##### 電力（Confidence 25%・Momentum 15/100）
 - **現在何が起きているか:** 継続性の高い構造的テーマに位置づけられています、Future Intelligenceのテーマ評価は★★★☆☆・成熟期です。
@@ -1821,7 +1809,7 @@
 - **崩れる条件［AI分析］:** 一過性の話題に留まり、構造的テーマとして定着しない可能性、テーマの成熟・鈍化に伴う材料出尽くし感、金利動向・規制動向など外部環境の変化
 - **投資仮説まとめ:** 決済 → causal_rulesが示す押し上げ要因: キャッシュレス決済の普及は、金融機関・プラットフォーム企業双方に事業機会をもたらしやすい → 金融、情報通信・生成AIへの設備投資・需要拡大が続くこと → 金融・SaaSへの波及 → 関連需要の増加を通じて、収益機会につながる可能性があると考えられます（将来の株価・業績を保証するものではありません）
 
-##### 住宅（Confidence 25%・Momentum 30/100）
+##### 住宅（Confidence 20%・Momentum 30/100）
 - **現在何が起きているか:** 既存の因果チェーン（causal_rules）にも該当します、関連セクター・関連銘柄も確認できるため、サプライチェーンへの波及も期待しやすいと考えられます、Future Intelligenceのテーマ評価は★☆☆☆☆・減速期です。
 - **今後起こりそうな変化［AI分析］:** Catalyst「causal_rulesが示す押し上げ要因: 建設・住宅関連の投資拡大は、電気工事・設備工事を手掛ける企業の受注環境改善につながりやすい」が実現する場合、「住宅」関連の需要・物色が広がりやすくなる可能性があります（既存シグナルの機械的な整理であり、断定ではありません）。
 - **恩恵を受ける業界:** 電力・インフラ
@@ -1832,6 +1820,18 @@
 - **監視指標:** Theme Momentum Scoreの推移、関連ニュース件数の変化、金利動向
 - **崩れる条件［AI分析］:** 一過性の話題に留まり、構造的テーマとして定着しない可能性、テーマの成熟・鈍化に伴う材料出尽くし感、金利動向・規制動向など外部環境の変化
 - **投資仮説まとめ:** 住宅 → causal_rulesが示す押し上げ要因: 建設・住宅関連の投資拡大は、電気工事・設備工事を手掛ける企業の受注環境改善につながりやすい → 電力・インフラへの設備投資・需要拡大が続くこと → 建設・金利への波及 → 関連需要の増加を通じて、収益機会につながる可能性があると考えられます（将来の株価・業績を保証するものではありません）
+
+##### 建設（Confidence 20%・Momentum 30/100）
+- **現在何が起きているか:** 既存の因果チェーン（causal_rules）にも該当します、関連セクター・関連銘柄も確認できるため、サプライチェーンへの波及も期待しやすいと考えられます、Future Intelligenceのテーマ評価は★☆☆☆☆・減速期です。
+- **今後起こりそうな変化［AI分析］:** Catalyst「causal_rulesが示す押し上げ要因: 建設・住宅関連の投資拡大は、電気工事・設備工事を手掛ける企業の受注環境改善につながりやすい」が実現する場合、「建設」関連の需要・物色が広がりやすくなる可能性があります（既存シグナルの機械的な整理であり、断定ではありません）。
+- **恩恵を受ける業界:** 電力・インフラ
+- **恩恵企業:** きんでん、日立製作所
+- **二次的恩恵企業（関連テーマ経由）:** 該当なし
+- **まだ注目されにくい企業（因果チェーン2段階先）:** 三菱UFJフィナンシャル・グループ、東京エレクトロン、ニデック、ソニーグループ、NVIDIA
+- **投資期間:** 分析材料不足
+- **監視指標:** Theme Momentum Scoreの推移、関連ニュース件数の変化、電力需給
+- **崩れる条件［AI分析］:** 一過性の話題に留まり、構造的テーマとして定着しない可能性、テーマの成熟・鈍化に伴う材料出尽くし感、金利動向・規制動向など外部環境の変化
+- **投資仮説まとめ:** 建設 → causal_rulesが示す押し上げ要因: 建設・住宅関連の投資拡大は、電気工事・設備工事を手掛ける企業の受注環境改善につながりやすい → 電力・インフラへの設備投資・需要拡大が続くこと → 住宅・電力への波及 → 関連需要の増加を通じて、収益機会につながる可能性があると考えられます（将来の株価・業績を保証するものではありません）
 
 ##### 旅行（Confidence 15%・Momentum 15/100）
 - **現在何が起きているか:** 既存の因果チェーン（causal_rules）にも該当します、Future Intelligenceのテーマ評価は★☆☆☆☆・減速期です。
@@ -2086,7 +2086,6 @@
 - → **自動車** — 本日時点で目立った材料は確認されておらず、様子見が意識されやすい状況です。
 - → **資源・エネルギー** — 本日時点で目立った材料は確認されておらず、様子見が意識されやすい状況です。
 - → **情報通信・生成AI** — 本日時点で目立った材料は確認されておらず、様子見が意識されやすい状況です。
-- → **電力・インフラ** — 本日時点で目立った材料は確認されておらず、様子見が意識されやすい状況です。
 - ↓ **金融** — 逆風ニュースが1件と追い風（0件）を上回っており、弱含みが意識されやすい状況です。
 
 ---
@@ -2180,7 +2179,7 @@ NYダウ下落
 | ドル指数（DXY） | 104.90 | -0.13% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/DX-Y.NYB) |
 | WTI原油先物 | 83.15 | -1.43% | ★★☆ | [🔗](https://finance.yahoo.com/quote/CL=F) |
 | 金先物（ゴールド） | 3,783.30 | +0.33% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/GC=F) |
-| ビットコイン | 45,007.70 | -0.77% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/BTC-USD) |
+| ビットコイン | 44,101.27 | -2.77% | ★★★ | [🔗](https://finance.yahoo.com/quote/BTC-USD) |
 
 ---
 ## 11. 為替・金利　★★★★☆
@@ -2195,15 +2194,15 @@ NYダウ下落
 
 ---
 ## 12. 今日の重要ニュースランキング　★★★★☆
-### 1位 ★★★★★ [OpenAI tells employees it must ‘lean into the pressures’ of being public company](https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html) 🏆AIが本日最重要と判断
-- 出典（事実）: CNBC Top News
+### 1位 ★★★★★ [Foxconn November revenue jumps 49% as AI demand drives record sales](https://www.investing.com/news/company-news/foxconn-november-revenue-jumps-49-as-ai-demand-drives-record-sales-5068802) 🏆AIが本日最重要と判断
+- 出典（事実）: Investing.com News
 - 理由（AI分析）: テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
 - 影響市場（AI分析）: 市場全体
 - 影響業種（AI分析）: 情報通信・生成AI
 - 営業トーク: 「「情報通信・生成AI」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
 
-### 2位 ★★★★★ [Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears](https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears)
-- 出典（事実）: Bloomberg Markets(見出し)
+### 2位 ★★★★★ [OpenAI tells employees it must ‘lean into the pressures’ of being public company](https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html)
+- 出典（事実）: CNBC Top News
 - 理由（AI分析）: テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
 - 影響市場（AI分析）: 市場全体
 - 影響業種（AI分析）: 情報通信・生成AI
@@ -2216,54 +2215,54 @@ NYダウ下落
 - 影響業種（AI分析）: 情報通信・生成AI
 - 営業トーク: 「「情報通信・生成AI」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
 
-### 4位 ★★★★★ [Boris VujÄiÄ: The AI opportunity for the euro area and the ECB](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html)
-- 出典（事実）: ECB Press Releases
-- 理由（AI分析）: テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
-- 影響市場（AI分析）: 市場全体
-- 影響業種（AI分析）: 情報通信・生成AI
-- 営業トーク: 「「情報通信・生成AI」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
-
-### 5位 ★★★★★ [米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む](http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html)
+### 4位 ★★★★★ [米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む](http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html)
 - 出典（事実）: NHKニュース 経済
 - 理由（AI分析）: テーマ「円高」に関連する、業種「金融」に関連する、「金融政策」の因果チェーンに該当するため、重要度が高いと判断しました。48時間超の記事ですが、影響期間の長いイベントのため鮮度減点は適用していません。
 - 影響市場（AI分析）: 為替
 - 影響業種（AI分析）: 金融
 - 営業トーク: 「「金融」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
 
-### 6位 ★★★★★ [TSMC says it has not increased investment in Arizona factory](https://www.investing.com/news/stock-market-news/tsmc-says-it-has-not-increased-investment-in-arizona-factory-5068464)
-- 出典（事実）: Investing.com News
+### 5位 ★★★★★ [TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech](https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html)
+- 出典（事実）: CNBC Top News
 - 理由（AI分析）: ウォッチリスト銘柄「TSMC」に言及しているため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
 - 影響市場（AI分析）: 市場全体
 - 影響業種（AI分析）: 特定業種なし
-- 営業トーク: 「「TSMC says it has not increased investment in Arizona factory」は市場全体の地合いを確認する材料の一つと考えられます。」
+- 営業トーク: 「「TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech」は市場全体の地合いを確認する材料の一つと考え…」
 
-### 7位 ★★★★★ [NVIDIA 四半期報告書の提出延期](https://news.yahoo.co.jp/pickup/6605096?source=rss)
-- 出典（事実）: Yahoo!ニュース 経済
-- 理由（AI分析）: ウォッチリスト銘柄「NVIDIA」に言及しているため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
+### 6位 ★★★★★ [Boris VujÄiÄ: The AI opportunity for the euro area and the ECB](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html)
+- 出典（事実）: ECB Press Releases
+- 理由（AI分析）: テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。
 - 影響市場（AI分析）: 市場全体
-- 影響業種（AI分析）: 特定業種なし
-- 営業トーク: 「「NVIDIA 四半期報告書の提出延期」は市場全体の地合いを確認する材料の一つと考えられます。」
+- 影響業種（AI分析）: 情報通信・生成AI
+- 営業トーク: 「「情報通信・生成AI」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
 
-### 8位 ★★★★★ [オープンAI 開発一時中断 AIみずからサイバー攻撃実行のおそれ](http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html)
+### 7位 ★★★★★ [オープンAI 開発一時中断 AIみずからサイバー攻撃実行のおそれ](http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html)
 - 出典（事実）: NHKニュース 経済
 - 理由（AI分析）: テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。48時間超の記事ですが、影響期間の長いイベントのため鮮度減点は適用していません。
 - 影響市場（AI分析）: 市場全体
 - 影響業種（AI分析）: 情報通信・生成AI
 - 営業トーク: 「「情報通信・生成AI」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
 
-### 9位 ★★★★★ [Stocks Sink in Broad AI Rout Sparked by China's DeepSeek](https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main)
+### 8位 ★★★★★ [Stocks Sink in Broad AI Rout Sparked by China's DeepSeek](https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main)
 - 出典（事実）: WSJ Markets
 - 理由（AI分析）: テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。48時間超の記事ですが、影響期間の長いイベントのため鮮度減点は適用していません。
 - 影響市場（AI分析）: 市場全体
 - 影響業種（AI分析）: 情報通信・生成AI
 - 営業トーク: 「「情報通信・生成AI」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
 
-### 10位 ★★★★★ [DeepSeek Won't Sink U.S. AI Titans](https://www.wsj.com/articles/deepseek-us-ai-stocks-nvidia-broadcom-6cdfae81?mod=rss_markets_main)
+### 9位 ★★★★★ [DeepSeek Won't Sink U.S. AI Titans](https://www.wsj.com/articles/deepseek-us-ai-stocks-nvidia-broadcom-6cdfae81?mod=rss_markets_main)
 - 出典（事実）: WSJ Markets
 - 理由（AI分析）: テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。48時間超の記事ですが、影響期間の長いイベントのため鮮度減点は適用していません。
 - 影響市場（AI分析）: 市場全体
 - 影響業種（AI分析）: 情報通信・生成AI
 - 営業トーク: 「「情報通信・生成AI」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
+
+### 10位 ★★★★★ [ホンダ社長に49歳の四竈氏昇格へ](https://news.yahoo.co.jp/pickup/6605107?source=rss)
+- 出典（事実）: Yahoo!ニュース 経済
+- 理由（AI分析）: 業種「自動車」に関連するため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
+- 影響市場（AI分析）: 市場全体
+- 影響業種（AI分析）: 自動車
+- 営業トーク: 「「自動車」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
 
 ---
 ## 13. 今日見るべき指標　★★★★☆
@@ -2285,10 +2284,10 @@ NYダウ下落
 
 **関連見出し（事実）:**
 - [オープンAI 開発一時中断 AIみずからサイバー攻撃実行のおそれ](http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html) — NHKニュース 経済
-- [Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears](https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears) — Bloomberg Markets(見出し)
 - [OpenAI tells employees it must ‘lean into the pressures’ of being public company](https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html) — CNBC Top News
 - [World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth](https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html) — CNBC Markets
 - [Stocks Sink in Broad AI Rout Sparked by China's DeepSeek](https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main) — WSJ Markets
+- [DeepSeek Won't Sink U.S. AI Titans](https://www.wsj.com/articles/deepseek-us-ai-stocks-nvidia-broadcom-6cdfae81?mod=rss_markets_main) — WSJ Markets
 
 ### 第2位: 円高　★★★☆☆
 - **今強い理由（AI分析）:** 本日一部円高に関する報道が出ており、輸出関連企業の収益への懸念が意識されやすい状況です。
@@ -2358,18 +2357,6 @@ NYダウ下落
 設定されている関連銘柄はありません。
 
 **営業トーク（AI分析）:** 「本日の資源・エネルギー関連ニュースは強弱まちまちです」
-
-### 第5位: 電力・インフラ　★★★☆☆
-**追い風（事実）:**
-該当なし（取得不可または該当ニュースなし）。
-
-**逆風（事実）:**
-該当なし（取得不可または該当ニュースなし）。
-
-**関連銘柄（事実）:**
-きんでん（-76.00 (-1.19%)）、日立製作所（-86.00 (-1.49%)）
-
-**営業トーク（AI分析）:** 「本日の電力・インフラ関連ニュースは強弱まちまちです」
 
 ---
 ## 16. 個別株ランキング　★★★★☆
@@ -2457,7 +2444,7 @@ NYダウ下落
 ### 第2位: NVIDIA（NVDA）　★★★★★
 直近値: 138.81 / 前日比: -11.76 (-7.81%)（事実）
 
-- **短期（AI分析）:** 前日比-11.76 (-7.81%)。 関連見出し: 「NVIDIA 四半期報告書の提出延期」（Yahoo!ニュース 経済）
+- **短期（AI分析）:** 前日比-11.76 (-7.81%)。 本日、個別の関連見出しは確認されませんでした。
 - **中期（AI分析）:** 中長期材料として関連付けられる業種動向は確認されませんでした（取得不可または該当なし）。
 - **長期（AI分析）:** 業種動向からの長期見解は本日時点では判断材料が不足しています。
 
@@ -2478,7 +2465,7 @@ NYダウ下落
 ### 第5位: TSMC（TSM）　★★★★★
 直近値: 358.41 / 前日比: -17.64 (-4.69%)（事実）
 
-- **短期（AI分析）:** 前日比-17.64 (-4.69%)。 関連見出し: 「TSMC says it has not increased investment in Arizona factory」（Investing.com News）
+- **短期（AI分析）:** 前日比-17.64 (-4.69%)。 関連見出し: 「TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech」（CNBC Top News）
 - **中期（AI分析）:** 中長期材料として関連付けられる業種動向は確認されませんでした（取得不可または該当なし）。
 - **長期（AI分析）:** 業種動向からの長期見解は本日時点では判断材料が不足しています。
 
@@ -2569,7 +2556,7 @@ NYダウ下落
 直近値: 138.81 / 前日比: -11.76 (-7.81%)（事実）
 
 - **理由（AI分析）:** 前日比-11.76 (-7.81%)と値動きが大きく、本日の注目銘柄として選定しました。
-- **注目材料（AI分析）:** 「NVIDIA 四半期報告書の提出延期」（Yahoo!ニュース 経済）
+- **注目材料（AI分析）:** 個別の関連見出しは確認されていません（取得不可または該当なし）。
 - **短期見通し（AI分析）:** 業種動向からの短期見通しは、本日時点では判断材料が不足しています。
 
 ### 第3位: Lam Research（LRCX）　★★★★★
@@ -2590,7 +2577,7 @@ NYダウ下落
 直近値: 358.41 / 前日比: -17.64 (-4.69%)（事実）
 
 - **理由（AI分析）:** 前日比-17.64 (-4.69%)と値動きが大きく、本日の注目銘柄として選定しました。
-- **注目材料（AI分析）:** 「TSMC says it has not increased investment in Arizona factory」（Investing.com News）
+- **注目材料（AI分析）:** 「TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech」（CNBC Top News）
 - **短期見通し（AI分析）:** 業種動向からの短期見通しは、本日時点では判断材料が不足しています。
 
 ---
@@ -2603,7 +2590,7 @@ NYダウ下落
 | ソニーグループ（6758.T） | ★★★★★ | 前日比下落、個別の材料は確認されませんでした。 |
 | ソフトバンクグループ（9984.T） | ★★★★★ | 業種「情報通信・生成AI」は強弱まちまちです。 |
 | 三菱UFJフィナンシャル・グループ（8306.T） | ★★★★★ | 業種「金融」に逆風の動きがあります。 |
-| 日立製作所（6501.T） | ★★★★☆ | 業種「電力・インフラ」は強弱まちまちです。 |
+| 日立製作所（6501.T） | ★★★★☆ | 前日比下落、個別の材料は確認されませんでした。 |
 | 東京エレクトロン（8035.T） | ★★★★★ | 前日比下落、個別の材料は確認されませんでした。 |
 | リクルートホールディングス（6098.T） | ★★★★☆ | 業種「情報通信・生成AI」は強弱まちまちです。 |
 | 川崎重工業（7012.T） | ★★★★☆ | 前日比下落、個別の材料は確認されませんでした。 |
@@ -2614,7 +2601,7 @@ NYダウ下落
 | パナソニックHD（6752.T） | ★★★★★ | 前日比下落、個別の材料は確認されませんでした。 |
 | 三菱ケミカルグループ（4188.T） | ★★★★★ | 前日比下落、個別の材料は確認されませんでした。 |
 | 旭化成（3407.T） | ★★★★★ | 前日比下落、個別の材料は確認されませんでした。 |
-| きんでん（1944.T） | ★★★★☆ | 業種「電力・インフラ」は強弱まちまちです。 |
+| きんでん（1944.T） | ★★★★☆ | 前日比下落、個別の材料は確認されませんでした。 |
 | 日本電信電話（9432.T） | ★★★★★ | 業種「情報通信・生成AI」は強弱まちまちです。 |
 
 **米国株:**
@@ -2623,14 +2610,14 @@ NYダウ下落
 |---|---|---|
 | Apple（AAPL） | ★★★☆☆ | 業種「情報通信・生成AI」は強弱まちまちです。 |
 | Microsoft（MSFT） | ★★★★★ | 業種「情報通信・生成AI」は強弱まちまちです。 |
-| NVIDIA（NVDA） | ★★★★★ | 「NVIDIA 四半期報告書の提出延期」など関連ニュースあり。 |
+| NVIDIA（NVDA） | ★★★★★ | 前日比下落、個別の材料は確認されませんでした。 |
 | Tesla（TSLA） | ★★★★★ | 業種「自動車」は強弱まちまちです。 |
 | Amazon（AMZN） | ★★★★☆ | 業種「情報通信・生成AI」は強弱まちまちです。 |
 | Alphabet（GOOGL） | ★★★★★ | 業種「情報通信・生成AI」は強弱まちまちです。 |
 | Meta Platforms（META） | ★★★☆☆ | 業種「情報通信・生成AI」は強弱まちまちです。 |
 | Palantir（PLTR） | ★★★★★ | 業種「情報通信・生成AI」は強弱まちまちです。 |
 | Arm Holdings（ARM） | ★★★★★ | 前日比下落、個別の材料は確認されませんでした。 |
-| TSMC（TSM） | ★★★★★ | 「TSMC says it has not increased investment in Arizona factory」など関連ニュースあり。 |
+| TSMC（TSM） | ★★★★★ | 「TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech」など関連ニュースあり。 |
 | ASML（ASML） | ★★★★★ | 前日比下落、個別の材料は確認されませんでした。 |
 | Lam Research（LRCX） | ★★★★★ | 前日比下落、個別の材料は確認されませんでした。 |
 | KLA（KLAC） | ★★★★★ | 前日比下落、個別の材料は確認されませんでした。 |
@@ -2679,9 +2666,9 @@ NYダウ下落
 直近値: 5,682.00 / 前日比: -86.00 (-1.49%)（事実）
 
 - **今日の材料（AI分析）:** 前日比-86.00 (-1.49%)。 本日、個別の関連見出しは確認されませんでした。
-- **今後1週間（AI分析）:** 業種「電力・インフラ」の見出しは強弱まちまちで、方向感がはっきりしません。（参考: 決算発表予定 2027-01-28）
-- **今後1か月（AI分析）:** 「電力・インフラ」の方向感がはっきりするまでは、1か月程度の見通しも中立的に捉えるのが妥当と考えられます。（参考: 決算発表予定 2027-01-28）
-- **長期評価（AI分析）:** 「電力・インフラ」の方向感が定まるまでは、長期見解も中立的に捉えるのが妥当と考えられます。
+- **今後1週間（AI分析）:** 中長期材料として関連付けられる業種動向は確認されませんでした（取得不可または該当なし）。（参考: 決算発表予定 2027-01-28）
+- **今後1か月（AI分析）:** 業種動向の判断材料が乏しく、1か月程度の見通しも不透明です。（参考: 決算発表予定 2027-01-28）
+- **長期評価（AI分析）:** 業種動向からの長期見解は本日時点では判断材料が不足しています。
 - **リスク（AI分析）:** 現時点で突出したリスク要因は確認されていませんが、相場全体の急変には留意が必要です。
 
 ### 東京エレクトロン（8035.T）
@@ -2778,9 +2765,9 @@ NYダウ下落
 直近値: 6,285.00 / 前日比: -76.00 (-1.19%)（事実）
 
 - **今日の材料（AI分析）:** 前日比-76.00 (-1.19%)。 本日、個別の関連見出しは確認されませんでした。
-- **今後1週間（AI分析）:** 業種「電力・インフラ」の見出しは強弱まちまちで、方向感がはっきりしません。（参考: 決算発表予定 2027-01-29）
-- **今後1か月（AI分析）:** 「電力・インフラ」の方向感がはっきりするまでは、1か月程度の見通しも中立的に捉えるのが妥当と考えられます。（参考: 決算発表予定 2027-01-29）
-- **長期評価（AI分析）:** 「電力・インフラ」の方向感が定まるまでは、長期見解も中立的に捉えるのが妥当と考えられます。
+- **今後1週間（AI分析）:** 中長期材料として関連付けられる業種動向は確認されませんでした（取得不可または該当なし）。（参考: 決算発表予定 2027-01-29）
+- **今後1か月（AI分析）:** 業種動向の判断材料が乏しく、1か月程度の見通しも不透明です。（参考: 決算発表予定 2027-01-29）
+- **長期評価（AI分析）:** 業種動向からの長期見解は本日時点では判断材料が不足しています。
 - **リスク（AI分析）:** 現時点で突出したリスク要因は確認されていませんが、相場全体の急変には留意が必要です。
 
 ### 日本電信電話（9432.T）
@@ -2815,7 +2802,7 @@ NYダウ下落
 ### NVIDIA（NVDA）
 直近値: 138.81 / 前日比: -11.76 (-7.81%)（事実）
 
-- **今日の材料（AI分析）:** 前日比-11.76 (-7.81%)。 関連見出し: 「NVIDIA 四半期報告書の提出延期」（Yahoo!ニュース 経済）
+- **今日の材料（AI分析）:** 前日比-11.76 (-7.81%)。 本日、個別の関連見出しは確認されませんでした。
 - **今後1週間（AI分析）:** 中長期材料として関連付けられる業種動向は確認されませんでした（取得不可または該当なし）。（参考: 決算発表予定 2027-02-24）
 - **今後1か月（AI分析）:** 業種動向の判断材料が乏しく、1か月程度の見通しも不透明です。（参考: 決算発表予定 2027-02-24）
 - **長期評価（AI分析）:** 業種動向からの長期見解は本日時点では判断材料が不足しています。
@@ -2878,7 +2865,7 @@ NYダウ下落
 ### TSMC（TSM）
 直近値: 358.41 / 前日比: -17.64 (-4.69%)（事実）
 
-- **今日の材料（AI分析）:** 前日比-17.64 (-4.69%)。 関連見出し: 「TSMC says it has not increased investment in Arizona factory」（Investing.com News）
+- **今日の材料（AI分析）:** 前日比-17.64 (-4.69%)。 関連見出し: 「TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech」（CNBC Top News）
 - **今後1週間（AI分析）:** 中長期材料として関連付けられる業種動向は確認されませんでした（取得不可または該当なし）。（参考: 決算発表予定 2027-01-14）
 - **今後1か月（AI分析）:** 業種動向の判断材料が乏しく、1か月程度の見通しも不透明です。（参考: 決算発表予定 2027-01-14）
 - **長期評価（AI分析）:** 業種動向からの長期見解は本日時点では判断材料が不足しています。
@@ -2925,7 +2912,7 @@ NYダウ下落
 **理由（AI分析）:** 業種「情報通信・生成AI」の関連銘柄として選出されていますが、本日時点では追い風・逆風が拮抗しており、慎重な見極めが必要です。
 
 ### 第4位: 日立製作所（6501.T）
-**理由（AI分析）:** 業種「電力・インフラ」の関連銘柄として選出されていますが、本日時点では追い風・逆風が拮抗しており、慎重な見極めが必要です。
+**理由（AI分析）:** 日立製作所は本日時点で明確な業種シグナルが確認されませんでしたが、ウォッチリスト銘柄として長期候補に含めています。
 
 ### 第5位: 東京エレクトロン（8035.T）
 **理由（AI分析）:** 東京エレクトロンは本日時点で明確な業種シグナルが確認されませんでしたが、ウォッチリスト銘柄として長期候補に含めています。
@@ -2986,9 +2973,9 @@ NYダウ下落
 
 ### 今日の雑談（相場以外の公開ニュース）
 
-- 「日本語文書の真偽で露が英仏非難」（Yahoo!ニュース トピックス）
-- 「インフル「だらだら流行」が続く」（Yahoo!ニュース トピックス）
-- 「タクシーにはねられ 歩行者重体」（Yahoo!ニュース トピックス）
+- 「米機墜落は別米機の誤射 イラン軍」（Yahoo!ニュース トピックス）
+- 「エヌビディア 内部統制に重大不備」（Yahoo!ニュース トピックス）
+- 「首相 公務含め普段はメイク自費」（Yahoo!ニュース トピックス）
 
 ### 想定質問
 
@@ -3072,13 +3059,13 @@ NYダウは前日比-396.08 (-0.77%)で推移しています。『AI』関連の
 ---
 ## 26. 朝会コメント　★★★☆☆
 ### 30秒バージョン
-おはようございます。本日の相場は強気40%、弱気65%と見立てています。最重要ニュースは「OpenAI tells employees it must ‘lean into the pressures’ of being public company」です。
+おはようございます。本日の相場は強気40%、弱気65%と見立てています。最重要ニュースは「Foxconn November revenue jumps 49% as AI demand drives record sales」です。
 
 ### 1分バージョン
 おはようございます。本日の相場は強気40%・中立-5%・弱気65%と見立てています。NYダウが前日比-0.77%と下落したこと、VIX指数が21.67と警戒的な水準にあること、業種別ニュースで逆風（1件）が追い風（0件）を上回っていること、為替が円安方向に動いていることなどから、上記の配分が想定されます。
 
 ### 3分バージョン
-おはようございます。本日の朝会コメントをお伝えします。本日の相場シナリオは、強気40%・中立-5%・弱気65%です。NYダウが前日比-0.77%と下落したこと、VIX指数が21.67と警戒的な水準にあること、業種別ニュースで逆風（1件）が追い風（0件）を上回っていること、為替が円安方向に動いていることなどから、上記の配分が想定されます。強気シナリオの理由としては、一部の指標に持ち直しの動きが見られることなどが続けば、上値を試す展開もあり得ると考えられます。一方で弱気シナリオの理由としては、NYダウが軟調に推移していること、VIX指数が警戒的な水準にあること、業種別の逆風ニュースが優勢であることなどを踏まえると、下押しリスクも意識される可能性があります。注目ニュースとして「OpenAI tells employees it must ‘lean into the pressures’ of being public company」があり、テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。注目ニュースとして「Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears」があり、テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
+おはようございます。本日の朝会コメントをお伝えします。本日の相場シナリオは、強気40%・中立-5%・弱気65%です。NYダウが前日比-0.77%と下落したこと、VIX指数が21.67と警戒的な水準にあること、業種別ニュースで逆風（1件）が追い風（0件）を上回っていること、為替が円安方向に動いていることなどから、上記の配分が想定されます。強気シナリオの理由としては、一部の指標に持ち直しの動きが見られることなどが続けば、上値を試す展開もあり得ると考えられます。一方で弱気シナリオの理由としては、NYダウが軟調に推移していること、VIX指数が警戒的な水準にあること、業種別の逆風ニュースが優勢であることなどを踏まえると、下押しリスクも意識される可能性があります。注目ニュースとして「Foxconn November revenue jumps 49% as AI demand drives record sales」があり、テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。注目ニュースとして「OpenAI tells employees it must ‘lean into the pressures’ of being public company」があり、テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
 
 ---
 ## 27. 今日の会話ネタ　★★★☆☆
@@ -3212,12 +3199,12 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 
 ### ニュース見出し
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6605107?source=rss)
-- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6605081?source=rss)
-- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6605096?source=rss)
+- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6605137?source=rss)
+- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6605133?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6605095?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6605118?source=rss)
-- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6605098?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6605132?source=rss)
+- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6605162?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6605127?source=rss)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015199771000.html)
@@ -3227,22 +3214,22 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199591000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199721000.html)
+- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further)
+- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned)
+- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-05/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-05/cash-strapped-spicejet-to-suspend-flights-for-six-days)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal)
-- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video)
-- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears)
-- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-05/bofa-ceo-moynihan-on-dealmaking-with-warren-buffett-video)
 - [CNBC Top News](https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html)
+- [CNBC Top News](https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html)
-- [CNBC Top News](https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html)
-- [CNBC Top News](https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html)
+- [CNBC Top News](https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html)
 - [CNBC Markets](https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html)
 - [CNBC Markets](https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html)
 - [CNBC Markets](https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html)
@@ -3275,14 +3262,14 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/germany-flash-services-pmi-falls-to-9-month-low-of-49-4-5e5d2763?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/powell-says-labor-market-not-a-source-of-significant-inflation-pressure-cc3b1297?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/feds-powell-says-rate-cut-on-the-table-as-soon-as-september-f3f7c8f2?mod=mw_rss_realtimeheadlines)
-- [Investing.com News](https://www.investing.com/news/sec-filings/united-airlines-holdings-extends-tax-benefits-plan-raises-exercise-price-93CH-5068680)
-- [Investing.com News](https://www.investing.com/news/company-news/fda-approves-dr-reddys-denosumab-biosimilars-sybdensi-and-fidoncy-93CH-5068679)
-- [Investing.com News](https://www.investing.com/news/insider-trading-news/chiron-real-estate-cio-buys-33530-in-company-stock-93CH-5068672)
-- [Investing.com News](https://www.investing.com/news/insider-trading-news/expedia-chief-legal-officer-sells-894030-in-company-stock-93CH-5068664)
-- [Investing.com News](https://www.investing.com/news/insider-trading-news/star-equity-holdings-ceo-sells-57060-in-preferred-stock-93CH-5068663)
-- [Investing.com News](https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655)
-- [Investing.com News](https://www.investing.com/news/stock-market-news/tsmc-says-it-has-not-increased-investment-in-arizona-factory-5068464)
-- [Investing.com News](https://www.investing.com/news/insider-trading-news/anglogold-ashanti-legal-chief-sells-shares-for-407900-93CH-5068645)
+- [Investing.com News](https://www.investing.com/news/stock-market-news/luigi-mangione-suggests-25year-sentence-for-health-insurance-ceo-killing-5068817)
+- [Investing.com News](https://www.investing.com/news/insider-trading-news/five-star-bancorp-director-donna-lucas-sells-44578-in-stock-93CH-5068811)
+- [Investing.com News](https://www.investing.com/news/insider-trading-news/butterfly-network-officer-sells-10678-in-company-stock-93CH-5068810)
+- [Investing.com News](https://www.investing.com/news/insider-trading-news/qnity-electronics-vp-michael-goss-sells-269348-in-company-stock-93CH-5068809)
+- [Investing.com News](https://www.investing.com/news/insider-trading-news/travel--leisure-director-stephen-holmes-sells-205m-in-stock-93CH-5068808)
+- [Investing.com News](https://www.investing.com/news/company-news/foxconn-november-revenue-jumps-49-as-ai-demand-drives-record-sales-5068802)
+- [Investing.com News](https://www.investing.com/news/insider-trading-news/motorola-solutions-ceo-sells-169-million-in-company-stock-93CH-5068797)
+- [Investing.com News](https://www.investing.com/news/insider-trading-news/steven-a-shaw-buys-13353-in-mastech-digital-stock-93CH-5068796)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers)
@@ -3307,6 +3294,7 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [ECB Press Releases](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html)
 - [ECB Press Releases](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html)
 - [ECB Press Releases](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html)
+- [CoinDesk](https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto)
 - [CoinDesk](https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed)
 - [CoinDesk](https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says)
 - [CoinDesk](https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings)
@@ -3314,23 +3302,22 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [CoinDesk](https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank)
 - [CoinDesk](https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan)
 - [CoinDesk](https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest)
-- [CoinDesk](https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years)
+- [CoinTelegraph](https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- [CoinTelegraph](https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-- [CoinTelegraph](https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-- [CoinTelegraph](https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6605122?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6605128?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6605126?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6605132?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6605131?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6605134?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6605123?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6605124?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6605149?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6605137?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6605155?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6605145?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6605144?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6605159?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6605161?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6605148?source=rss)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html)
