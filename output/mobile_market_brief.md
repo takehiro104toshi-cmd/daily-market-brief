@@ -8,11 +8,11 @@
 **日経平均の直近値は59,944.73円（前日比 -1,665.17 (-2.70%)）。**
 
 ## 2. 岡三ストラテジスト視点　★★★★★
-**Foxconn November revenue jumps 49% as AI demand drives record sales** ★★★☆☆
+**When will AI break today’s encryption? Analyst shares his forecast** ★★★☆☆
 「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
 恩恵: 該当なし ／ 悪影響: 該当なし
 
-**OpenAI tells employees it must ‘lean into the pressures’ of being public company** ★★★☆☆
+**Jensen Huang’s drubbing in Washington has open-source AI developers on edge** ★★★☆☆
 「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
 恩恵: 該当なし ／ 悪影響: 該当なし
 
@@ -31,7 +31,7 @@
 ### 🌍 Today's Future Signals ★★★★★
 今日世界で何が変化したかを、3分で最初に把握するブロックです。
 
-今日もっとも重要な変化: **AI**（Momentum 100/100・急加速）— 本日7件の関連見出しが確認されています、本日のExecutive Summary（最重要ニュース）にも関連しています、既存の因果チェーン（causal_rules）にも該当します、継続性の高い構造的テーマに位置づけられています、関連セクター・関連銘柄も確認できるため、サプライチェーンへの波及も期待しやすいと考えられます、Future Intelligenceのテーマ評価は★★★★★・急成長期です。
+今日もっとも重要な変化: **AI**（Momentum 100/100・急加速）— 本日8件の関連見出しが確認されています、本日のExecutive Summary（最重要ニュース）にも関連しています、既存の因果チェーン（causal_rules）にも該当します、継続性の高い構造的テーマに位置づけられています、関連セクター・関連銘柄も確認できるため、サプライチェーンへの波及も期待しやすいと考えられます、Future Intelligenceのテーマ評価は★★★★★・急成長期です。
 **AI** ★★★★★（急成長期 ／ 継続性: 高い）
 **為替** ★★★☆☆（成長初期 ／ 継続性: 中程度）
 **サイバーセキュリティ** ★★☆☆☆（黎明期 ／ 継続性: 中程度）
@@ -50,7 +50,7 @@ Catalyst［AI分析］: causal_rulesが示す押し上げ要因: AI関連の設�
 ### 🏭 Industry Intelligence ★★★★☆
 業界単位でどこに追い風が吹いているかを整理するブロックです。
 
-注目業界: AI（関連見出し7件）
+注目業界: AI（関連見出し8件）
 国家戦略メモ［AI分析］: 日本（AI分析: AI、半導体、防衛、GX、電力、人口減少、高齢化などの分野に政策関心が向かいやすいと考えられます。）
 
 ### 📈 Stock Intelligence ★★★★★
