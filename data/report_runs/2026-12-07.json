@@ -20,6 +20,25 @@
       "git_commit_sha": "cea460fc3deacf687c46cfbfe8a00bd8933abd15",
       "generation_status": "success",
       "html_valid": true
+    },
+    "evening": {
+      "status": "success",
+      "scheduled_time": "17:20",
+      "started_at": "2026-12-07T02:14:38.685254+09:00",
+      "data_fetch_started_at": "2026-12-07T02:14:38.685254+09:00",
+      "trigger_type": "schedule",
+      "is_recovery_run": false,
+      "workflow_run_id": "47677882329",
+      "generated_at": "2026-12-07T02:14:38.685254+09:00",
+      "report_build_completed_at": "2026-12-07T02:14:38.685254+09:00",
+      "retry_count": 0,
+      "slot_label": "夕方総括",
+      "generated_at_jst": "2026-12-07T02:14:38.685254+09:00",
+      "generated_at_utc": "2026-12-06T17:14:38.685254+00:00",
+      "report_date_jst": "2026-12-07",
+      "git_commit_sha": "005bff798a8f2fc1f707cf05ec7a848b8097ba69",
+      "generation_status": "success",
+      "html_valid": true
     }
   }
 }
