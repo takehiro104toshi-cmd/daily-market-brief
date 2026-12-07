@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Tokyo",
+  "slots": {
+    "market_close": {
+      "status": "success",
+      "scheduled_time": "15:40",
+      "started_at": "2026-12-08T05:09:44.795284+09:00",
+      "data_fetch_started_at": "2026-12-08T05:09:44.795284+09:00",
+      "trigger_type": "schedule",
+      "is_recovery_run": false,
+      "workflow_run_id": "47908025353",
+      "generated_at": "2026-12-08T05:09:44.795284+09:00",
+      "report_build_completed_at": "2026-12-08T05:09:44.795284+09:00",
+      "retry_count": 0,
+      "slot_label": "大引けレポート",
+      "generated_at_jst": "2026-12-08T05:09:44.795284+09:00",
+      "generated_at_utc": "2026-12-07T20:09:44.795284+00:00",
+      "report_date_jst": "2026-12-08",
+      "git_commit_sha": "6aa304e3ba6045e2c9e7035f5616af2a65fbad06",
+      "generation_status": "success",
+      "html_valid": true
+    }
+  }
+}
