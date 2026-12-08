@@ -39,6 +39,25 @@
       "git_commit_sha": "0900f6e71dcbe9b6b9767ddb2ec44f1e60d9b747",
       "generation_status": "success",
       "html_valid": true
+    },
+    "pre_market": {
+      "status": "success",
+      "scheduled_time": "07:30",
+      "started_at": "2026-12-08T16:46:38.121245+09:00",
+      "data_fetch_started_at": "2026-12-08T16:46:38.121245+09:00",
+      "trigger_type": "schedule",
+      "is_recovery_run": false,
+      "workflow_run_id": "48013510442",
+      "generated_at": "2026-12-08T16:46:38.121245+09:00",
+      "report_build_completed_at": "2026-12-08T16:46:38.121245+09:00",
+      "retry_count": 0,
+      "slot_label": "寄り前レポート",
+      "generated_at_jst": "2026-12-08T16:46:38.121245+09:00",
+      "generated_at_utc": "2026-12-08T07:46:38.121245+00:00",
+      "report_date_jst": "2026-12-08",
+      "git_commit_sha": "996caf2b57149907464903e076a42ba4d1fc6f34",
+      "generation_status": "success",
+      "html_valid": true
     }
   }
 }
