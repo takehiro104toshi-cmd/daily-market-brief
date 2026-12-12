@@ -8,11 +8,11 @@
 **日経平均の直近値は57,564.61円（前日比 -2,249.43 (-3.76%)）。**
 
 ## 2. 岡三ストラテジスト視点　★★★★★
-**AI Boom Spurs ‘Revenge of the Physical World’** ★★★☆☆
+**Bitcoin in the AI age: How real is the attack vector?** ★★★☆☆
 「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
 恩恵: 該当なし ／ 悪影響: 該当なし
 
-**Coinbase chief Armstrong says crypto will become preferred currency of AI** ★★★☆☆
+**AI Boom Spurs ‘Revenge of the Physical World’** ★★★☆☆
 「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
 恩恵: 該当なし ／ 悪影響: 該当なし
 
