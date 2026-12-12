@@ -1,4 +1,4 @@
-# Morning Market Brief Mobile — 2026年12月12日
+# Morning Market Brief Mobile — 2026年12月13日
 
 > スマホでの閲覧に最適化した短縮版です。詳細は `latest_market_brief.md` をご覧ください。投資助言ではありません。
 
@@ -8,11 +8,11 @@
 **日経平均の直近値は57,564.61円（前日比 -2,249.43 (-3.76%)）。**
 
 ## 2. 岡三ストラテジスト視点　★★★★★
-**AI upends mathematics as machines tackle problems once reserved for humans** ★★★☆☆
+**AI Boom Spurs ‘Revenge of the Physical World’** ★★★☆☆
 「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
 恩恵: 該当なし ／ 悪影響: 該当なし
 
-**European stocks risk lagging U.S. equities in 2027 as AI trade recovers** ★★★☆☆
+**Coinbase chief Armstrong says crypto will become preferred currency of AI** ★★★☆☆
 「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
 恩恵: 該当なし ／ 悪影響: 該当なし
 
@@ -31,7 +31,7 @@
 ### 🌍 Today's Future Signals ★★★★★
 今日世界で何が変化したかを、3分で最初に把握するブロックです。
 
-今日もっとも重要な変化: **AI**（Momentum 100/100・急加速）— 本日11件の関連見出しが確認されています、本日のExecutive Summary（最重要ニュース）にも関連しています、既存の因果チェーン（causal_rules）にも該当します、継続性の高い構造的テーマに位置づけられています、関連セクター・関連銘柄も確認できるため、サプライチェーンへの波及も期待しやすいと考えられます、Future Intelligenceのテーマ評価は★★★★★・急成長期です。
+今日もっとも重要な変化: **AI**（Momentum 100/100・急加速）— 本日9件の関連見出しが確認されています、本日のExecutive Summary（最重要ニュース）にも関連しています、既存の因果チェーン（causal_rules）にも該当します、継続性の高い構造的テーマに位置づけられています、関連セクター・関連銘柄も確認できるため、サプライチェーンへの波及も期待しやすいと考えられます、Future Intelligenceのテーマ評価は★★★★★・急成長期です。
 **AI** ★★★★★（急成長期 ／ 継続性: 高い）
 **為替** ★★★☆☆（成長初期 ／ 継続性: 中程度）
 **サイバーセキュリティ** ★★☆☆☆（黎明期 ／ 継続性: 中程度）
@@ -50,7 +50,7 @@ Catalyst［AI分析］: causal_rulesが示す押し上げ要因: AI関連の設�
 ### 🏭 Industry Intelligence ★★★★☆
 業界単位でどこに追い風が吹いているかを整理するブロックです。
 
-注目業界: AI（関連見出し11件）
+注目業界: AI（関連見出し9件）
 国家戦略メモ［AI分析］: 日本（AI分析: AI、半導体、防衛、GX、電力、人口減少、高齢化などの分野に政策関心が向かいやすいと考えられます。）
 
 ### 📈 Stock Intelligence ★★★★★
