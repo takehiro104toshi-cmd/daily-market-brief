@@ -108,18 +108,18 @@
 - **営業で話すポイント:** 「三菱UFJフィナンシャル・グループなどには追い風、ソフトバンクグループ、日本電信電話などには逆風が意識されやすい局面とお伝えできます。」
 - **重要度内訳（8軸）:** 市場インパクト2 ／ 継続性3 ／ 営業利用価値4 ／ 日本株影響度3 ／ 米国株影響度2 ／ 個別株へ展開できるか5 ／ テーマ株へ展開できるか5 ／ 今後数週間重要か3
 
-### 4. Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says　★★★☆☆
-- **ニュース:** 「Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says」（CNBC Markets）
-- **岡三ストラテジストならどう見るか:** 「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
-- **重要テーマ:** AI
-- **関連セクター:** 情報通信・生成AI
+### 4. Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go　★★☆☆☆
+- **ニュース:** 「Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go」（CNBC Top News）
+- **岡三ストラテジストならどう見るか:** 「特定テーマなし」というテーマの一環として、「特定業種なし」関連への波及が意識されやすいニュースと考えられます。
+- **重要テーマ:** 特定テーマなし
+- **関連セクター:** 特定業種なし
 - **恩恵銘柄:** 該当なし
 - **悪影響銘柄:** 該当なし
-- **営業で話すポイント:** 「「情報通信・生成AI」関連の値動きを確認しておきたい局面です。」
-- **重要度内訳（8軸）:** 市場インパクト2 ／ 継続性5 ／ 営業利用価値3 ／ 日本株影響度3 ／ 米国株影響度1 ／ 個別株へ展開できるか1 ／ テーマ株へ展開できるか3 ／ 今後数週間重要か5
+- **営業で話すポイント:** 「「特定業種なし」関連の値動きを確認しておきたい局面です。」
+- **重要度内訳（8軸）:** 市場インパクト3 ／ 継続性1 ／ 営業利用価値5 ／ 日本株影響度1 ／ 米国株影響度1 ／ 個別株へ展開できるか1 ／ テーマ株へ展開できるか1 ／ 今後数週間重要か1
 
-### 5. Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography　★★★☆☆
-- **ニュース:** 「Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography」（ECB Press Releases）
+### 5. Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says　★★★☆☆
+- **ニュース:** 「Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says」（CNBC Markets）
 - **岡三ストラテジストならどう見るか:** 「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
 - **重要テーマ:** AI
 - **関連セクター:** 情報通信・生成AI
@@ -2179,7 +2179,7 @@ NYダウ下落
 | ドル指数（DXY） | 105.51 | -0.15% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/DX-Y.NYB) |
 | WTI原油先物 | 77.20 | -5.75% | ★★★ | [🔗](https://finance.yahoo.com/quote/CL=F) |
 | 金先物（ゴールド） | 3,743.70 | -0.06% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/GC=F) |
-| ビットコイン | 48,044.72 | +2.37% | ★★★ | [🔗](https://finance.yahoo.com/quote/BTC-USD) |
+| ビットコイン | 47,655.56 | +1.55% | ★★☆ | [🔗](https://finance.yahoo.com/quote/BTC-USD) |
 
 ---
 ## 11. 為替・金利　★★★★☆
@@ -2215,54 +2215,54 @@ NYダウ下落
 - 影響業種（AI分析）: 金融
 - 営業トーク: 「「金融」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
 
-### 4位 ★★★★★ [Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says](https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html)
+### 4位 ★★★★★ [Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go](https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html)
+- 出典（事実）: CNBC Top News
+- 理由（AI分析）: ウォッチリスト銘柄「Amazon」に言及しているため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
+- 影響市場（AI分析）: 市場全体
+- 影響業種（AI分析）: 特定業種なし
+- 営業トーク: 「「Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go」は市場全体の地合…」
+
+### 5位 ★★★★★ [Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says](https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html)
 - 出典（事実）: CNBC Markets
 - 理由（AI分析）: テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。48時間超の記事ですが、影響期間の長いイベントのため鮮度減点は適用していません。
 - 影響市場（AI分析）: 市場全体
 - 影響業種（AI分析）: 情報通信・生成AI
 - 営業トーク: 「「情報通信・生成AI」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
 
-### 5位 ★★★★★ [Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html)
+### 6位 ★★★★★ [Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html)
 - 出典（事実）: ECB Press Releases
 - 理由（AI分析）: テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。48時間超の記事ですが、影響期間の長いイベントのため鮮度減点は適用していません。
 - 影響市場（AI分析）: 市場全体
 - 影響業種（AI分析）: 情報通信・生成AI
 - 営業トーク: 「「情報通信・生成AI」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
 
-### 6位 ★★★★★ [Boris VujÄiÄ: The AI opportunity for the euro area and the ECB](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html)
+### 7位 ★★★★★ [Boris VujÄiÄ: The AI opportunity for the euro area and the ECB](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html)
 - 出典（事実）: ECB Press Releases
 - 理由（AI分析）: テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。48時間超の記事ですが、影響期間の長いイベントのため鮮度減点は適用していません。
 - 影響市場（AI分析）: 市場全体
 - 影響業種（AI分析）: 情報通信・生成AI
 - 営業トーク: 「「情報通信・生成AI」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
 
-### 7位 ★★★★★ [オープンAI 開発一時中断 AIみずからサイバー攻撃実行のおそれ](http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html)
+### 8位 ★★★★★ [オープンAI 開発一時中断 AIみずからサイバー攻撃実行のおそれ](http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html)
 - 出典（事実）: NHKニュース 経済
 - 理由（AI分析）: テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。48時間超の記事ですが、影響期間の長いイベントのため鮮度減点は適用していません。
 - 影響市場（AI分析）: 市場全体
 - 影響業種（AI分析）: 情報通信・生成AI
 - 営業トーク: 「「情報通信・生成AI」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
 
-### 8位 ★★★★★ [Stocks Sink in Broad AI Rout Sparked by China's DeepSeek](https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main)
+### 9位 ★★★★★ [Stocks Sink in Broad AI Rout Sparked by China's DeepSeek](https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main)
 - 出典（事実）: WSJ Markets
 - 理由（AI分析）: テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。48時間超の記事ですが、影響期間の長いイベントのため鮮度減点は適用していません。
 - 影響市場（AI分析）: 市場全体
 - 影響業種（AI分析）: 情報通信・生成AI
 - 営業トーク: 「「情報通信・生成AI」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
 
-### 9位 ★★★★★ [DeepSeek Won't Sink U.S. AI Titans](https://www.wsj.com/articles/deepseek-us-ai-stocks-nvidia-broadcom-6cdfae81?mod=rss_markets_main)
+### 10位 ★★★★★ [DeepSeek Won't Sink U.S. AI Titans](https://www.wsj.com/articles/deepseek-us-ai-stocks-nvidia-broadcom-6cdfae81?mod=rss_markets_main)
 - 出典（事実）: WSJ Markets
 - 理由（AI分析）: テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。48時間超の記事ですが、影響期間の長いイベントのため鮮度減点は適用していません。
 - 影響市場（AI分析）: 市場全体
 - 影響業種（AI分析）: 情報通信・生成AI
 - 営業トーク: 「「情報通信・生成AI」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
-
-### 10位 ★★★★★ [NY外国為替市場 円高ドル安が進む 米雇用統計発表受け](http://www3.nhk.or.jp/news/html/20260807/k10015199721000.html)
-- 出典（事実）: NHKニュース 経済
-- 理由（AI分析）: テーマ「円高」に関連する、「為替」の因果チェーンに該当するため、重要度が高いと判断しました。48時間超の記事ですが、影響期間の長いイベントのため鮮度減点は適用していません。
-- 影響市場（AI分析）: 為替
-- 影響業種（AI分析）: 特定業種なし
-- 営業トーク: 「為替への影響が意識されており、値動きを確認したい局面です。」
 
 ---
 ## 13. 今日見るべき指標　★★★★☆
@@ -2481,7 +2481,7 @@ NYダウ下落
 ### 第9位: Amazon（AMZN）　★★★★☆
 直近値: 252.39 / 前日比: +2.50 (+1.00%)（事実）
 
-- **短期（AI分析）:** 前日比+2.50 (+1.00%)。 本日、個別の関連見出しは確認されませんでした。
+- **短期（AI分析）:** 前日比+2.50 (+1.00%)。 関連見出し: 「Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go」（CNBC Top News）
 - **中期（AI分析）:** 業種「情報通信・生成AI」の見出しは強弱まちまちで、方向感がはっきりしません。
 - **長期（AI分析）:** 「情報通信・生成AI」の方向感が定まるまでは、長期見解も中立的に捉えるのが妥当と考えられます。
 
@@ -2600,7 +2600,7 @@ NYダウ下落
 | Microsoft（MSFT） | ★★★☆☆ | 業種「情報通信・生成AI」は強弱まちまちです。 |
 | NVIDIA（NVDA） | ★★★★☆ | 前日比上昇、個別の材料は確認されませんでした。 |
 | Tesla（TSLA） | ★★★☆☆ | 前日比上昇、個別の材料は確認されませんでした。 |
-| Amazon（AMZN） | ★★★★☆ | 業種「情報通信・生成AI」は強弱まちまちです。 |
+| Amazon（AMZN） | ★★★★☆ | 「Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go」など関連ニュースあり。 |
 | Alphabet（GOOGL） | ★★★★☆ | 業種「情報通信・生成AI」は強弱まちまちです。 |
 | Meta Platforms（META） | ★★★★★ | 業種「情報通信・生成AI」は強弱まちまちです。 |
 | Palantir（PLTR） | ★★★☆☆ | 業種「情報通信・生成AI」は強弱まちまちです。 |
@@ -2808,7 +2808,7 @@ NYダウ下落
 ### Amazon（AMZN）
 直近値: 252.39 / 前日比: +2.50 (+1.00%)（事実）
 
-- **今日の材料（AI分析）:** 前日比+2.50 (+1.00%)。 本日、個別の関連見出しは確認されませんでした。
+- **今日の材料（AI分析）:** 前日比+2.50 (+1.00%)。 関連見出し: 「Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go」（CNBC Top News）
 - **今後1週間（AI分析）:** 業種「情報通信・生成AI」の見出しは強弱まちまちで、方向感がはっきりしません。（参考: 決算発表予定 2027-02-04）
 - **今後1か月（AI分析）:** 「情報通信・生成AI」の方向感がはっきりするまでは、1か月程度の見通しも中立的に捉えるのが妥当と考えられます。（参考: 決算発表予定 2027-02-04）
 - **長期評価（AI分析）:** 「情報通信・生成AI」の方向感が定まるまでは、長期見解も中立的に捉えるのが妥当と考えられます。
@@ -2961,9 +2961,9 @@ NYダウ下落
 
 ### 今日の雑談（相場以外の公開ニュース）
 
-- 「セルビアの工場で爆発 11人死亡」（Yahoo!ニュース トピックス）
-- 「日産婦学会 内密出産の法制化要望」（Yahoo!ニュース トピックス）
-- 「「私的訓練」指導役が口止め指示」（Yahoo!ニュース トピックス）
+- 「九州 今夜から局地的に激しい雨」（Yahoo!ニュース トピックス）
+- 「北朝鮮 日本のミサイル配備に警告」（Yahoo!ニュース トピックス）
+- 「車に3人はねられる 2人が意識不明」（Yahoo!ニュース トピックス）
 
 ### 想定質問
 
@@ -3192,8 +3192,8 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6605976?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6606007?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6605993?source=rss)
+- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6606041?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6605940?source=rss)
-- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6605921?source=rss)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015199771000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015199891000.html)
@@ -3215,9 +3215,9 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [CNBC Top News](https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html)
+- [CNBC Top News](https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html)
-- [CNBC Top News](https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html)
 - [CNBC Markets](https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html)
 - [CNBC Markets](https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html)
 - [CNBC Markets](https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html)
@@ -3234,14 +3234,14 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [WSJ Markets](https://www.wsj.com/articles/safe-haven-currencies-strengthen-amid-fears-over-global-tariffs-9964e17a?mod=rss_markets_main)
 - [WSJ Markets](https://www.wsj.com/articles/u-s-natural-gas-futures-fall-on-shifting-weather-forecasts-1ef3e457?mod=rss_markets_main)
 - [WSJ Markets](https://www.wsj.com/articles/building-products-distributor-qxo-launching-hostile-bid-for-beacon-de024410?mod=rss_markets_main)
+- [MarketWatch Top Stories](https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories)
+- [MarketWatch Top Stories](https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories)
 - [MarketWatch Top Stories](https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories)
 - [MarketWatch Top Stories](https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories)
 - [MarketWatch Top Stories](https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories)
 - [MarketWatch Top Stories](https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories)
 - [MarketWatch Top Stories](https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories)
 - [MarketWatch Top Stories](https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories)
-- [MarketWatch Top Stories](https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories)
-- [MarketWatch Top Stories](https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/elon-musk-in-a-post-on-x-says-some-of-his-trump-posts-went-too-far-and-that-he-regrets-them-90e73a6a?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/bank-of-england-decision-on-thursday-will-be-at-12-02-p-m-local-time-instead-of-12-p-m-due-to-ve-day-two-minutes-of-silence-1f6bed66?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/swiss-national-bank-cuts-interest-rates-by-a-half-point-to-0-5-ed1fce78?mod=mw_rss_realtimeheadlines)
@@ -3250,6 +3250,7 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/germany-flash-services-pmi-falls-to-9-month-low-of-49-4-5e5d2763?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/powell-says-labor-market-not-a-source-of-significant-inflation-pressure-cc3b1297?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/feds-powell-says-rate-cut-on-the-table-as-soon-as-september-f3f7c8f2?mod=mw_rss_realtimeheadlines)
+- [Investing.com News](https://www.investing.com/news/insider-trading-news/oil-states-international-director-sells-125136-in-stock-93CH-5083733)
 - [Investing.com News](https://www.investing.com/news/economy-news/europe-is-winning-on-the-things-money-cant-buy-here-is-how-5083721)
 - [Investing.com News](https://www.investing.com/news/insider-trading-news/primis-financial-director-buys-37179-in-stock-93CH-5083709)
 - [Investing.com News](https://www.investing.com/news/insider-trading-news/aura-minerals-director-sells-136-million-in-stock-93CH-5083708)
@@ -3257,7 +3258,6 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [Investing.com News](https://www.investing.com/news/economy-news/europes-2027-elections-political-uncertainty-but-limited-market-risks-ubs-says-5083702)
 - [Investing.com News](https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5083691)
 - [Investing.com News](https://www.investing.com/news/commodities-news/peruvian-senate-votes-to-end-informal-mining-scheme-despite-protests-5083690)
-- [Investing.com News](https://www.investing.com/news/stock-market-news/pepsico-weighs-ceo-succession-and-strategic-overhaul-as-stock-us-sales-lag--wsj-5083687)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob)
@@ -3291,14 +3291,14 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [CoinTelegraph](https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6606032?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6606010?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6606036?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6606031?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6606033?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6606042?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6606039?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6606046?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6606049?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6606043?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6606047?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6606041?source=rss)
 - [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6606035?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6606026?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6606034?source=rss)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html)
