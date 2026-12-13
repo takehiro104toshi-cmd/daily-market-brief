@@ -2179,7 +2179,7 @@ NYダウ下落
 | ドル指数（DXY） | 105.51 | -0.15% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/DX-Y.NYB) |
 | WTI原油先物 | 77.20 | -5.75% | ★★★ | [🔗](https://finance.yahoo.com/quote/CL=F) |
 | 金先物（ゴールド） | 3,743.70 | -0.06% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/GC=F) |
-| ビットコイン | 47,738.49 | +0.29% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/BTC-USD) |
+| ビットコイン | 47,931.82 | +0.69% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/BTC-USD) |
 
 ---
 ## 11. 為替・金利　★★★★☆
@@ -2188,7 +2188,7 @@ NYダウ下落
 | 名称 | 値 | 前日比 | ★ | 出典 |
 |---|---|---|---|---|
 | 米ドル/円 | 161.56 | +0.29% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/JPY=X) |
-| ユーロ/円 | 173.87 | -0.90% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/EURJPY=X) |
+| ユーロ/円 | 173.79 | -0.04% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/EURJPY=X) |
 | ユーロ/米ドル | 1.08 | -1.19% | ★★☆ | [🔗](https://finance.yahoo.com/quote/EURUSD=X) |
 | 米10年国債利回り | 4.88 | -0.93% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/^TNX) |
 
@@ -3203,22 +3203,22 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199591000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199721000.html)
+- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-13/vietnam-air-contracts-to-lease-19-boeing-planes-at-3-3-billion)
+- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-13/somali-airlines-aircraft-arrive-in-mogadishu-ahead-of-relaunch)
+- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-13/bloomberg-this-weekend-12-13-2026-video)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-13/bookmarked-news-stories-on-our-reading-list-video)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-13/wall-street-fears-deeper-washout-is-needed-for-stocks-rebound)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-13/mamdani-pushes-for-higher-taxes-on-nyc-millionaires-video)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-13/vance-s-globalism-remarks-set-tone-for-g20-summit-video)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-13/tech-turbulence-is-set-to-fuel-more-volatility-spikes-in-2027)
-- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-13/burns-warns-chip-curbs-could-trigger-china-retaliation-video)
-- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-13/israel-s-new-government-faces-netanyahu-protests-video)
-- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-13/mastercard-s-meyer-sees-global-growth-accelerating-video)
 - [CNBC Top News](https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html)
-- [CNBC Top News](https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html)
-- [CNBC Top News](https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html)
+- [CNBC Top News](https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html)
+- [CNBC Top News](https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html)
 - [CNBC Markets](https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html)
 - [CNBC Markets](https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html)
 - [CNBC Markets](https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html)
@@ -3235,14 +3235,14 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [WSJ Markets](https://www.wsj.com/articles/safe-haven-currencies-strengthen-amid-fears-over-global-tariffs-9964e17a?mod=rss_markets_main)
 - [WSJ Markets](https://www.wsj.com/articles/u-s-natural-gas-futures-fall-on-shifting-weather-forecasts-1ef3e457?mod=rss_markets_main)
 - [WSJ Markets](https://www.wsj.com/articles/building-products-distributor-qxo-launching-hostile-bid-for-beacon-de024410?mod=rss_markets_main)
+- [MarketWatch Top Stories](https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories)
+- [MarketWatch Top Stories](https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories)
+- [MarketWatch Top Stories](https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories)
+- [MarketWatch Top Stories](https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories)
+- [MarketWatch Top Stories](https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories)
 - [MarketWatch Top Stories](https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories)
 - [MarketWatch Top Stories](https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories)
 - [MarketWatch Top Stories](https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories)
-- [MarketWatch Top Stories](https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories)
-- [MarketWatch Top Stories](https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories)
-- [MarketWatch Top Stories](https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories)
-- [MarketWatch Top Stories](https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories)
-- [MarketWatch Top Stories](https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/elon-musk-in-a-post-on-x-says-some-of-his-trump-posts-went-too-far-and-that-he-regrets-them-90e73a6a?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/bank-of-england-decision-on-thursday-will-be-at-12-02-p-m-local-time-instead-of-12-p-m-due-to-ve-day-two-minutes-of-silence-1f6bed66?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/swiss-national-bank-cuts-interest-rates-by-a-half-point-to-0-5-ed1fce78?mod=mw_rss_realtimeheadlines)
@@ -3251,14 +3251,14 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/germany-flash-services-pmi-falls-to-9-month-low-of-49-4-5e5d2763?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/powell-says-labor-market-not-a-source-of-significant-inflation-pressure-cc3b1297?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/feds-powell-says-rate-cut-on-the-table-as-soon-as-september-f3f7c8f2?mod=mw_rss_realtimeheadlines)
+- [Investing.com News](https://www.investing.com/news/insider-trading-news/carlsmed-chief-operating-officer-sells-16695-in-common-stock-93CH-5084044)
+- [Investing.com News](https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-48k-as-30bn-wallet-migration-reshapes-crypto-holdings-5083830)
+- [Investing.com News](https://www.investing.com/news/insider-trading-news/lanzatech-10-owner-ivo-tzenov-acquires-17550-in-common-stock-93CH-5084040)
+- [Investing.com News](https://www.investing.com/news/insider-trading-news/donegal-mutual-buys-335104-in-donegal-group-stock-93CH-5084037)
+- [Investing.com News](https://www.investing.com/news/insider-trading-news/gaia-director-paul-sutherland-buys-3856-in-company-stock-93CH-5084036)
 - [Investing.com News](https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013)
-- [Investing.com News](https://www.investing.com/news/insider-trading-news/church--dwight-director-sells-131-million-in-stock-93CH-5084010)
-- [Investing.com News](https://www.investing.com/news/insider-trading-news/northrim-bancorp-director-shauna-hegna-buys-1085-in-stock-93CH-5084009)
-- [Investing.com News](https://www.investing.com/news/economy-news/vietnam-to-scrap-tariffs-on-us-industrial-goods-under-trade-deal-5084006)
-- [Investing.com News](https://www.investing.com/news/insider-trading-news/customers-bancorp-ceo-buys-359844-in-stock-93CH-5084004)
-- [Investing.com News](https://www.investing.com/news/insider-trading-news/renasant-director-sean-suggs-sells-340909-in-common-stock-93CH-5084000)
-- [Investing.com News](https://www.investing.com/news/economy-news/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges-5083762)
-- [Investing.com News](https://www.investing.com/news/insider-trading-news/citizens--northern-director-buys-46k-in-common-stock-93CH-5083995)
+- [Investing.com News](https://www.investing.com/news/commodities-news/pope-leo-to-appoint-seven-new-cardinals-in-february-including-new-york-archbishop-5083935)
+- [Investing.com News](https://www.investing.com/news/insider-trading-news/japan-post-holdings-trims-aflac-stake-for-129-million-93CH-5084031)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob)
