@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Asia/Tokyo",
+  "slots": {
+    "morning_close": {
+      "status": "success",
+      "scheduled_time": "11:30",
+      "started_at": "2026-12-14T01:21:55.410494+09:00",
+      "data_fetch_started_at": "2026-12-14T01:21:55.410494+09:00",
+      "trigger_type": "schedule",
+      "is_recovery_run": false,
+      "workflow_run_id": "49133498163",
+      "generated_at": "2026-12-14T01:21:55.410494+09:00",
+      "report_build_completed_at": "2026-12-14T01:21:55.410494+09:00",
+      "retry_count": 0,
+      "slot_label": "前場終了レポート",
+      "generated_at_jst": "2026-12-14T01:21:55.410494+09:00",
+      "generated_at_utc": "2026-12-13T16:21:55.410494+00:00",
+      "report_date_jst": "2026-12-14",
+      "git_commit_sha": "55b8bfb10cc82d8e157fea97827e1402aff70946",
+      "generation_status": "success",
+      "html_valid": true
+    }
+  }
+}
