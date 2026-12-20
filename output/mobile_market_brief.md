@@ -8,13 +8,13 @@
 **日経平均の直近値は60,482.35円（前日比 +716.39 (+1.20%)）。**
 
 ## 2. 岡三ストラテジスト視点　★★★★★
-**5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy** ★★★☆☆
-「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
-恩恵: 該当なし ／ 悪影響: 該当なし
-
 **日銀利上げ 奨学金負担増にがく然** ★★★★☆
 金利上昇は金融機関の利ざや改善に追い風となる一方、グロース株には割引率上昇を通じた逆風となりやすい
 恩恵: 三菱UFJフィナンシャル・グループ ／ 悪影響: ソフトバンクグループ、日本電信電話、リクルートホールディングス、Microsoft、Amazon、Alphabet、Meta Platforms、Palantir、Apple
+
+**OpenAI faces harsher demands from lenders, FT reports** ★★★☆☆
+「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
+恩恵: 該当なし ／ 悪影響: 該当なし
 
 ## 3. Future Intelligence Engine　★★★★★
 **🎯 Today's Action（今日確認すべきこと）**
