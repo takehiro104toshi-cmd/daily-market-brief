@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-21",
+  "timezone": "Asia/Tokyo",
+  "slots": {
+    "pre_market": {
+      "status": "success",
+      "scheduled_time": "07:30",
+      "started_at": "2026-12-21T10:24:15.455316+09:00",
+      "data_fetch_started_at": "2026-12-21T10:24:15.455316+09:00",
+      "trigger_type": "schedule",
+      "is_recovery_run": false,
+      "workflow_run_id": "50707187703",
+      "generated_at": "2026-12-21T10:24:15.455316+09:00",
+      "report_build_completed_at": "2026-12-21T10:24:15.455316+09:00",
+      "retry_count": 0,
+      "slot_label": "寄り前レポート",
+      "generated_at_jst": "2026-12-21T10:24:15.455316+09:00",
+      "generated_at_utc": "2026-12-21T01:24:15.455316+00:00",
+      "report_date_jst": "2026-12-21",
+      "git_commit_sha": "9d45c79cea6962ea90f86d75ec944af4e6276521",
+      "generation_status": "success",
+      "html_valid": true
+    }
+  }
+}
