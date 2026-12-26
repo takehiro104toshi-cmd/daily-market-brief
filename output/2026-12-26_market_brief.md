@@ -2166,7 +2166,7 @@ NYダウ上昇
 | ドル指数（DXY） | 106.06 | -0.29% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/DX-Y.NYB) |
 | WTI原油先物 | 80.93 | -0.44% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/CL=F) |
 | 金先物（ゴールド） | 3,646.70 | +0.78% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/GC=F) |
-| ビットコイン | 49,105.18 | -1.51% | ★★☆ | [🔗](https://finance.yahoo.com/quote/BTC-USD) |
+| ビットコイン | 49,081.97 | -1.55% | ★★☆ | [🔗](https://finance.yahoo.com/quote/BTC-USD) |
 
 ---
 ## 11. 為替・金利　★★★★☆
@@ -2948,9 +2948,9 @@ NYダウ上昇
 
 ### 今日の雑談（相場以外の公開ニュース）
 
-- 「JALとANA計117便欠航 大雪影響」（Yahoo!ニュース トピックス）
-- 「揺れるいのちの党 離党届ラッシュ」（Yahoo!ニュース トピックス）
-- 「後発地震注意情報 経験どう生かす」（Yahoo!ニュース トピックス）
+- 「日本海側中心に大雪 交通情報など」（Yahoo!ニュース トピックス）
+- 「滞留対策 新千歳で到着便一部制限」（Yahoo!ニュース トピックス）
+- 「イラン国会議長 中国との結束強調」（Yahoo!ニュース トピックス）
 
 ### 想定質問
 
@@ -3046,7 +3046,7 @@ NYダウは前日比+432.69 (+0.86%)で推移しています。『AI』関連の
 ## 27. 今日の会話ネタ　★★★☆☆
 1. 最近の株式市場は落ち着いた雰囲気のようですね（VIX指数 14.82）。
 2. 今、「AI」の話題がニュースでよく取り上げられていますね。
-3. 今日は「JALとANA計117便欠航 大雪影響」というニュースが話題になっています。
+3. 今日は「滞留対策 新千歳で到着便一部制限」というニュースが話題になっています。
 
 ---
 ## 28. 想定質問と回答例　★★★☆☆
@@ -3174,13 +3174,13 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [Yahoo Finance](https://finance.yahoo.com/quote/KLAC)
 
 ### ニュース見出し
-- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607680?source=rss)
+- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607700?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607669?source=rss)
-- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607638?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607675?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607686?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607656?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607664?source=rss)
+- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607690?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607665?source=rss)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015199771000.html)
@@ -3190,6 +3190,7 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199591000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199721000.html)
+- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027)
@@ -3197,7 +3198,6 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan)
-- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video)
 - [CNBC Top News](https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html)
@@ -3279,14 +3279,14 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [CoinTelegraph](https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607680?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607679?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607660?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607684?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607694?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607700?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607687?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607695?source=rss)
 - [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607683?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607686?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607665?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607678?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607670?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607703?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607699?source=rss)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html)
