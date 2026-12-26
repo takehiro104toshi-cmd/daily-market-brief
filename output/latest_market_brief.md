@@ -39,20 +39,19 @@
 
 ## 📱 今日の5分要約
 
-■今日の結論: 本日の相場は強気71%・普通-1%・弱気30%と見立てています。
-■重要ニュース3件: China to speed up AI data rules and build national data market／‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?／AI is accelerating cyberattacks. The playbook looks familiar
-■注目テーマ3つ: AI／円高／利上げ
-■見るべき指数: …
+■今日の結論: 本日の相場は強気73%・普通-3%・弱気30%と見立てています。
+■重要ニュース3件: An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027／‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?／AI is accelerating cyberattacks. The playbook looks familiar
+■注目…
 
 ---
 ## 1. 今日の結論　★★★★★
-**米国市場はNYダウが前日比+0.86%と上昇。今日の相場は強気71%・弱気30%とAIは見立てています。**
+**米国市場はNYダウが前日比+0.86%と上昇。今日の相場は強気73%・弱気30%とAIは見立てています。**
 **為替は米ドル/円161.81円。金利・為替の動きが日本株の方向感を左右しそうです。**
 **日経平均の直近値は60,245.04円（前日比 -370.35 (-0.61%)）。**
 
 ---
 ## 2. AI Executive Summary　★★★★★
-### 1. 「China to speed up AI data rules and build national data market」（Investing.com News）　★★★★★
+### 1. 「An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027」（CNBC Top News）　★★★★★
 - **理由（AI分析）:** テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
 - **日本株への影響（AI分析）:** ソフトバンクグループ・日本電信電話など「情報通信・生成AI」関連銘柄の材料として意識されています。
 - **ドル円への影響（AI分析）:** 為替への直接的な影響は限定的とみられます。
@@ -78,8 +77,8 @@
 
 ---
 ## 3. 岡三ストラテジスト視点　★★★★★
-### 1. China to speed up AI data rules and build national data market　★★★☆☆
-- **ニュース:** 「China to speed up AI data rules and build national data market」（Investing.com News）
+### 1. An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027　★★★☆☆
+- **ニュース:** 「An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027」（CNBC Top News）
 - **岡三ストラテジストならどう見るか:** 「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
 - **重要テーマ:** AI
 - **関連セクター:** 情報通信・生成AI
@@ -200,8 +199,8 @@
   本日の関連見出し: 0件／EV普及は車載電池・関連部材・電池材料（資源）への需要拡大につながりやすい
 - **金融** ★☆☆☆☆（フェーズ: 減速期 ／ 継続性: 限定的）
   本日の関連見出し: 0件／金利上昇は金融機関の利ざや改善に追い風となる一方、グロース株には割引率上昇を通じた逆風となりやすい
-- **金利** ★★☆☆☆（フェーズ: 黎明期 ／ 継続性: 中程度）
-  本日の関連見出し: 1件／金利上昇は金融機関の利ざや改善に追い風となる一方、グロース株には割引率上昇を通じた逆風となりやすい
+- **金利** ★★★☆☆（フェーズ: 成長初期 ／ 継続性: 中程度）
+  本日の関連見出し: 2件／金利上昇は金融機関の利ざや改善に追い風となる一方、グロース株には割引率上昇を通じた逆風となりやすい
 - **為替** ★★★☆☆（フェーズ: 成長初期 ／ 継続性: 中程度）
   本日の関連見出し: 2件／円安方向への動きは輸出関連の採算改善期待につながりやすい
 - **消費** ★☆☆☆☆（フェーズ: 減速期 ／ 継続性: 限定的）
@@ -261,7 +260,7 @@
   関連セクター: 自動車、電機・電線・素材、資源・エネルギー ／ 関連銘柄: トヨタ自動車、デンソー、Tesla、パナソニックHD、古河電工、など
 - **金融**: 30/100（横ばい）— 既存の因果チェーン（causal_rules）にも該当します、関連セクター・関連銘柄も確認できるため、サプライチェーンへの波及も期待しやすいと考えられます、Future Intelligenceのテーマ評価は★☆☆☆☆・減速期です。
   関連セクター: 金融 ／ 関連銘柄: 三菱UFJフィナンシャル・グループ
-- **金利**: 46/100（加速）— 本日1件の関連見出しが確認されています、本日の重要ニュースにも関連しています、既存の因果チェーン（causal_rules）にも該当します、関連セクター・関連銘柄も確認できるため、サプライチェーンへの波及も期待しやすいと考えられます、Future Intelligenceのテーマ評価は★★☆☆☆・黎明期です。
+- **金利**: 52/100（加速）— 本日2件の関連見出しが確認されています、本日の重要ニュースにも関連しています、既存の因果チェーン（causal_rules）にも該当します、関連セクター・関連銘柄も確認できるため、サプライチェーンへの波及も期待しやすいと考えられます、Future Intelligenceのテーマ評価は★★★☆☆・成長初期です。
   関連セクター: 金融 ／ 関連銘柄: 三菱UFJフィナンシャル・グループ
 - **為替**: 52/100（加速）— 本日2件の関連見出しが確認されています、本日の重要ニュースにも関連しています、既存の因果チェーン（causal_rules）にも該当します、関連セクター・関連銘柄も確認できるため、サプライチェーンへの波及も期待しやすいと考えられます、Future Intelligenceのテーマ評価は★★★☆☆・成長初期です。
   関連セクター: 自動車、重工業・防衛 ／ 関連銘柄: トヨタ自動車、デンソー、Tesla、川崎重工業
@@ -456,12 +455,12 @@
   競争環境: AI分析: 三菱UFJフィナンシャル・グループなど、関連銘柄として意識される企業を中心とした競争環境にあると考えられます。 ／ 参入障壁: AI分析: 金融など関連業種の設備・技術・供給網が参入障壁になりやすいと考えられます。
   主なリスク: 分析材料不足: リスク要因を推定できる材料が確認できていません。
   判断根拠: causal_rules一致、サプライチェーン波及（恩恵銘柄）の確認
-- **金利**［AI分析］（現在フェーズ: 黎明期）
-  市場ステージ: AI分析: 現在のフェーズは「黎明期」と推定されます。金利上昇は金融機関の利ざや改善に追い風となる一方、グロース株には割引率上昇を通じた逆風となりやすい
+- **金利**［AI分析］（現在フェーズ: 成長初期）
+  市場ステージ: AI分析: 現在のフェーズは「成長初期」と推定されます。金利上昇は金融機関の利ざや改善に追い風となる一方、グロース株には割引率上昇を通じた逆風となりやすい
   普及状況: AI分析: 話題化が始まっている段階で、実際の普及状況を示す材料はまだ限定的と考えられます。
   競争環境: AI分析: 三菱UFJフィナンシャル・グループなど、関連銘柄として意識される企業を中心とした競争環境にあると考えられます。 ／ 参入障壁: AI分析: 金融など関連業種の設備・技術・供給網が参入障壁になりやすいと考えられます。
-  主なリスク: 分析材料不足: リスク要因を推定できる材料が確認できていません。
-  判断根拠: causal_rules一致、本日の関連見出し1件、サプライチェーン波及（恩恵銘柄）の確認
+  主なリスク: AI分析: 話題化・期待の高まりを背景に、材料出尽くしや期待先行によるボラティリティに注意が必要と考えられます。
+  判断根拠: causal_rules一致、本日の関連見出し2件、サプライチェーン波及（恩恵銘柄）の確認
 - **為替**［AI分析］（現在フェーズ: 成長初期）
   市場ステージ: AI分析: 現在のフェーズは「成長初期」と推定されます。円安方向への動きは輸出関連の採算改善期待につながりやすい
   普及状況: AI分析: 話題化が始まっている段階で、実際の普及状況を示す材料はまだ限定的と考えられます。
@@ -750,13 +749,13 @@
   根拠: causal_rules一致、Sector Ranking該当、サプライチェーン解決
 
 ##### 金利
-- Momentum: 46/100（加速）
-- Lifecycle: 黎明期 ／ 継続性: 中程度
+- Momentum: 52/100（加速）
+- Lifecycle: 成長初期 ／ 継続性: 中程度
 - 関連テーマ: 金融、為替、住宅
 - Catalyst［AI分析］: causal_rulesが示す押し上げ要因: 金利上昇は金融機関の利ざや改善に追い風となる一方、グロース株には割引率上昇を通じた逆風となりやすい／金融への設備投資・需要拡大が続くこと／本日のニュース増加・Theme Momentum Scoreの上昇傾向が続くこと
 - Risk［AI分析］: 一過性の話題に留まり、構造的テーマとして定着しない可能性／金利動向・規制動向など外部環境の変化
-- Confidence: 51%
-  根拠: ニュースあり、重要ニュース一致、Momentum高、causal_rules一致、Sector Ranking該当、サプライチェーン解決
+- Confidence: 58%
+  根拠: ニュース多数、重要ニュース一致、Momentum高、causal_rules一致、Sector Ranking該当、サプライチェーン解決
 
 ##### 為替
 - Momentum: 52/100（加速）
@@ -871,9 +870,9 @@
 
 #### 次に来る業界（本日のモメンタム順）
 1. **AI**（関連見出し10件）— AI関連の設備投資拡大は、半導体・データセンター運営主体・電力設備（変圧器・電気工事）・電線・冷却部材など、周辺サプライチェーン全体へ波及しやすい
-2. **為替**（関連見出し2件）— 円安方向への動きは輸出関連の採算改善期待につながりやすい
-3. **サイバーセキュリティ**（関連見出し1件）— 本日の関連ニュースの傾向から注目が集まっているテーマと考えられます。
-4. **金利**（関連見出し1件）— 金利上昇は金融機関の利ざや改善に追い風となる一方、グロース株には割引率上昇を通じた逆風となりやすい
+2. **金利**（関連見出し2件）— 金利上昇は金融機関の利ざや改善に追い風となる一方、グロース株には割引率上昇を通じた逆風となりやすい
+3. **為替**（関連見出し2件）— 円安方向への動きは輸出関連の採算改善期待につながりやすい
+4. **サイバーセキュリティ**（関連見出し1件）— 本日の関連ニュースの傾向から注目が集まっているテーマと考えられます。
 5. **広告**（関連見出し1件）— クラウド・スマートフォン関連需要の拡大は、プラットフォーム企業や半導体需要への波及につながりやすい
 
 #### サプライチェーン分析
@@ -956,7 +955,7 @@
 - ★☆☆☆☆ **EV**（減速期）
 - ★☆☆☆☆ **蓄電池**（減速期）
 - ★☆☆☆☆ **金融**（減速期）
-- ★★☆☆☆ **金利**（黎明期）
+- ★★★☆☆ **金利**（成長初期）
 - ★★★☆☆ **為替**（成長初期）
 - ★☆☆☆☆ **消費**（減速期）
 - ★☆☆☆☆ **人材**（減速期）
@@ -1016,10 +1015,10 @@
   判断理由: Momentumは急加速（100/100）、Lifecycleは急成長期（継続性: 高い）、Confidenceは90%であることから、「注目継続」と考えられます（断定的な売買判断ではありません）。
 - **三菱UFJフィナンシャル・グループ（8306.T）**: 注目継続
   関連テーマ: 金融、金利、決済
-  Momentum: 46/100（加速）／Lifecycle: 黎明期（継続性: 中程度）／Confidence: 51%
+  Momentum: 52/100（加速）／Lifecycle: 成長初期（継続性: 中程度）／Confidence: 58%
   Catalyst［AI分析］: causal_rulesが示す押し上げ要因: 金利上昇は金融機関の利ざや改善に追い風となる一方、グロース株には割引率上昇を通じた逆風となりやすい／金融への設備投資・需要拡大が続くこと／本日のニュース増加・Theme Momentum Scoreの上昇傾向が続くこと
   Risk［AI分析］: 一過性の話題に留まり、構造的テーマとして定着しない可能性／金利動向・規制動向など外部環境の変化
-  判断理由: Momentumは加速（46/100）、Lifecycleは黎明期（継続性: 中程度）、Confidenceは51%であることから、「注目継続」と考えられます（断定的な売買判断ではありません）。
+  判断理由: Momentumは加速（52/100）、Lifecycleは成長初期（継続性: 中程度）、Confidenceは58%であることから、「注目継続」と考えられます（断定的な売買判断ではありません）。
 - **日立製作所（6501.T）**: 注目継続
   関連テーマ: AI、半導体、EV、蓄電池、住宅、建設
   Momentum: 100/100（急加速）／Lifecycle: 急成長期（継続性: 高い）／Confidence: 90%
@@ -1220,13 +1219,13 @@
 
 ##### 三菱UFJフィナンシャル・グループ（8306.T）
 - 関連テーマ: 金融、金利、決済（3件）
-- Momentum: 46/100（加速）
-- Lifecycle: 黎明期 ／ 継続性: 中程度
+- Momentum: 52/100（加速）
+- Lifecycle: 成長初期 ／ 継続性: 中程度
 - Catalyst［AI分析］: causal_rulesが示す押し上げ要因: 金利上昇は金融機関の利ざや改善に追い風となる一方、グロース株には割引率上昇を通じた逆風となりやすい／金融への設備投資・需要拡大が続くこと／本日のニュース増加・Theme Momentum Scoreの上昇傾向が続くこと
 - Risk［AI分析］: 一過性の話題に留まり、構造的テーマとして定着しない可能性／テーマの成熟・鈍化に伴う材料出尽くし感／金利動向・規制動向など外部環境の変化
-- Confidence: 51%
+- Confidence: 58%
 - 現在の判断: 注目継続
-- なぜ長期で見るのか: 「金利」というテーマの拡大が続く限り、causal_rulesが示す押し上げ要因: 金利上昇は金融機関の利ざや改善に追い風となる一方、グロース株には割引率上昇を通じた逆風となりやすいことから、関連需要は構造的に増える可能性があると考えられます（現在のフェーズ: 黎明期、Momentum: 加速）。
+- なぜ長期で見るのか: 「金利」というテーマの拡大が続く限り、causal_rulesが示す押し上げ要因: 金利上昇は金融機関の利ざや改善に追い風となる一方、グロース株には割引率上昇を通じた逆風となりやすいことから、関連需要は構造的に増える可能性があると考えられます（現在のフェーズ: 成長初期、Momentum: 加速）。
 - 今後注目するイベント: 決算、設備投資動向、金利動向
 - 関連するテーマ: 金利 → 金融 → 為替 → 住宅
 - 投資ストーリー: 金利 → causal_rulesが示す押し上げ要因: 金利上昇は金融機関の利ざや改善に追い風となる一方、グロース株には割引率上昇を通じた逆風となりやすい → 金融への設備投資・需要拡大が続くこと → 金融・為替・住宅への波及 → 関連需要の増加を通じて、収益機会につながる可能性があると考えられます（将来の株価・業績を保証するものではありません）
@@ -1618,6 +1617,18 @@
 - **崩れる条件［AI分析］:** テーマの成熟・鈍化に伴う材料出尽くし感、金利動向・規制動向など外部環境の変化
 - **投資仮説まとめ:** 防衛 → causal_rulesが示す押し上げ要因: 防衛予算の拡大方針は、防衛関連の受注環境改善につながりやすい → 重工業・防衛への設備投資・需要拡大が続くこと → 宇宙・サイバーセキュリティ・資源への波及 → 関連需要の増加を通じて、収益機会につながる可能性があると考えられます（将来の株価・業績を保証するものではありません）
 
+##### 金利（Confidence 58%・Momentum 52/100）
+- **現在何が起きているか:** 本日2件の関連見出しが確認されています、本日の重要ニュースにも関連しています、既存の因果チェーン（causal_rules）にも該当します、関連セクター・関連銘柄も確認できるため、サプライチェーンへの波及も期待しやすいと考えられます、Future Intelligenceのテーマ評価は★★★☆☆・成長初期です。
+- **今後起こりそうな変化［AI分析］:** Catalyst「causal_rulesが示す押し上げ要因: 金利上昇は金融機関の利ざや改善に追い風となる一方、グロース株には割引率上昇を通じた逆風となりやすい」が実現する場合、「金利」関連の需要・物色が広がりやすくなる可能性があります（既存シグナルの機械的な整理であり、断定ではありません）。
+- **恩恵を受ける業界:** 金融
+- **恩恵企業:** 三菱UFJフィナンシャル・グループ
+- **二次的恩恵企業（関連テーマ経由）:** トヨタ自動車、デンソー、Tesla、川崎重工業、きんでん
+- **まだ注目されにくい企業（因果チェーン2段階先）:** ソフトバンクグループ、日本電信電話、リクルートホールディングス、Microsoft、東京エレクトロン
+- **投資期間:** 半年・1年
+- **監視指標:** Theme Momentum Scoreの推移、関連ニュース件数の変化、金利動向、為替動向
+- **崩れる条件［AI分析］:** 一過性の話題に留まり、構造的テーマとして定着しない可能性、金利動向・規制動向など外部環境の変化
+- **投資仮説まとめ:** 金利 → causal_rulesが示す押し上げ要因: 金利上昇は金融機関の利ざや改善に追い風となる一方、グロース株には割引率上昇を通じた逆風となりやすい → 金融への設備投資・需要拡大が続くこと → 金融・為替・住宅への波及 → 関連需要の増加を通じて、収益機会につながる可能性があると考えられます（将来の株価・業績を保証するものではありません）
+
 ##### 為替（Confidence 53%・Momentum 52/100）
 - **現在何が起きているか:** 本日2件の関連見出しが確認されています、本日の重要ニュースにも関連しています、既存の因果チェーン（causal_rules）にも該当します、関連セクター・関連銘柄も確認できるため、サプライチェーンへの波及も期待しやすいと考えられます、Future Intelligenceのテーマ評価は★★★☆☆・成長初期です。
 - **今後起こりそうな変化［AI分析］:** Catalyst「causal_rulesが示す押し上げ要因: 円安方向への動きは輸出関連の採算改善期待につながりやすい」が実現する場合、「為替」関連の需要・物色が広がりやすくなる可能性があります（既存シグナルの機械的な整理であり、断定ではありません）。
@@ -1629,18 +1640,6 @@
 - **監視指標:** Theme Momentum Scoreの推移、関連ニュース件数の変化、為替動向、自動車販売動向、半導体市況
 - **崩れる条件［AI分析］:** 一過性の話題に留まり、構造的テーマとして定着しない可能性、金利動向・規制動向など外部環境の変化
 - **投資仮説まとめ:** 為替 → causal_rulesが示す押し上げ要因: 円安方向への動きは輸出関連の採算改善期待につながりやすい → 自動車、重工業・防衛への設備投資・需要拡大が続くこと → 自動車・金融・半導体への波及 → 関連需要の増加を通じて、収益機会につながる可能性があると考えられます（将来の株価・業績を保証するものではありません）
-
-##### 金利（Confidence 51%・Momentum 46/100）
-- **現在何が起きているか:** 本日1件の関連見出しが確認されています、本日の重要ニュースにも関連しています、既存の因果チェーン（causal_rules）にも該当します、関連セクター・関連銘柄も確認できるため、サプライチェーンへの波及も期待しやすいと考えられます、Future Intelligenceのテーマ評価は★★☆☆☆・黎明期です。
-- **今後起こりそうな変化［AI分析］:** Catalyst「causal_rulesが示す押し上げ要因: 金利上昇は金融機関の利ざや改善に追い風となる一方、グロース株には割引率上昇を通じた逆風となりやすい」が実現する場合、「金利」関連の需要・物色が広がりやすくなる可能性があります（既存シグナルの機械的な整理であり、断定ではありません）。
-- **恩恵を受ける業界:** 金融
-- **恩恵企業:** 三菱UFJフィナンシャル・グループ
-- **二次的恩恵企業（関連テーマ経由）:** トヨタ自動車、デンソー、Tesla、川崎重工業、きんでん
-- **まだ注目されにくい企業（因果チェーン2段階先）:** ソフトバンクグループ、日本電信電話、リクルートホールディングス、Microsoft、東京エレクトロン
-- **投資期間:** 半年・1年
-- **監視指標:** Theme Momentum Scoreの推移、関連ニュース件数の変化、金利動向、為替動向
-- **崩れる条件［AI分析］:** 一過性の話題に留まり、構造的テーマとして定着しない可能性、金利動向・規制動向など外部環境の変化
-- **投資仮説まとめ:** 金利 → causal_rulesが示す押し上げ要因: 金利上昇は金融機関の利ざや改善に追い風となる一方、グロース株には割引率上昇を通じた逆風となりやすい → 金融への設備投資・需要拡大が続くこと → 金融・為替・住宅への波及 → 関連需要の増加を通じて、収益機会につながる可能性があると考えられます（将来の株価・業績を保証するものではありません）
 
 ##### 資源（Confidence 45%・Momentum 30/100）
 - **現在何が起きているか:** 既存の因果チェーン（causal_rules）にも該当します、継続性の高い構造的テーマに位置づけられています、Future Intelligenceのテーマ評価は★★★☆☆・成熟期です。
@@ -2030,17 +2029,17 @@
 ## 5. 今日の相場シナリオ　★★★★☆
 | シナリオ | 確率 | 注目指標 |
 |---|---|---|
-| 強気 | 71% | NYダウ・S&P500 |
-| 普通（中立） | -1% | 米10年金利・為替（米ドル/円） |
+| 強気 | 73% | NYダウ・S&P500 |
+| 普通（中立） | -3% | 米10年金利・為替（米ドル/円） |
 | 弱気 | 30% | VIX指数 |
 
-> **AI分析（総括）:** NYダウが前日比+0.86%と上昇したこと、VIX指数が14.82と落ち着いた水準にあること、業種別ニュースで逆風（1件）が追い風（0件）を上回っていること、為替が円安方向に動いていることなどから、上記の配分が想定されます。
+> **AI分析（総括）:** NYダウが前日比+0.86%と上昇したこと、VIX指数が14.82と落ち着いた水準にあること、為替が円安方向に動いていることなどから、上記の配分が想定されます。
 
 **強気シナリオの理由（AI分析）:** NYダウが底堅く推移していること、VIX指数が落ち着いていることなどが続けば、上値を試す展開もあり得ると考えられます。
 
 **中立シナリオの理由（AI分析）:** 強気・弱気材料が拮抗しており、方向感を欠く展開が続く可能性も考えられます。
 
-**弱気シナリオの理由（AI分析）:** 業種別の逆風ニュースが優勢であることなどを踏まえると、下押しリスクも意識される可能性があります。
+**弱気シナリオの理由（AI分析）:** 一部に不透明な材料が残っていることなどを踏まえると、下押しリスクも意識される可能性があります。
 
 ---
 ## 6. 日経平均・ドル円・米国市場 個別シナリオ　★★★★☆
@@ -2084,9 +2083,9 @@
 
 ---
 ## 8. セクターランキング　★★★★☆
+- → **金融** — 追い風・逆風の材料が拮抗しており、方向感を欠く展開が意識されやすい状況です。
 - → **資源・エネルギー** — 本日時点で目立った材料は確認されておらず、様子見が意識されやすい状況です。
 - → **情報通信・生成AI** — 本日時点で目立った材料は確認されておらず、様子見が意識されやすい状況です。
-- ↓ **金融** — 逆風ニュースが1件と追い風（0件）を上回っており、弱含みが意識されやすい状況です。
 
 ---
 ## 9. マーケット分析　★★★★☆
@@ -2108,7 +2107,7 @@
 
 ↓
 
-**業界**: 追い風: 該当なし／逆風: 金融
+**業界**: 追い風: 該当なし／逆風: 該当なし
 
 ↓
 
@@ -2167,7 +2166,7 @@ NYダウ上昇
 | ドル指数（DXY） | 106.06 | -0.29% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/DX-Y.NYB) |
 | WTI原油先物 | 80.93 | -0.44% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/CL=F) |
 | 金先物（ゴールド） | 3,646.70 | +0.78% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/GC=F) |
-| ビットコイン | 48,966.98 | -0.45% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/BTC-USD) |
+| ビットコイン | 49,105.18 | -1.51% | ★★☆ | [🔗](https://finance.yahoo.com/quote/BTC-USD) |
 
 ---
 ## 11. 為替・金利　★★★★☆
@@ -2182,8 +2181,8 @@ NYダウ上昇
 
 ---
 ## 12. 今日の重要ニュースランキング　★★★★☆
-### 1位 ★★★★★ [China to speed up AI data rules and build national data market](https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129) 🏆AIが本日最重要と判断
-- 出典（事実）: Investing.com News
+### 1位 ★★★★★ [An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027](https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html) 🏆AIが本日最重要と判断
+- 出典（事実）: CNBC Top News
 - 理由（AI分析）: テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
 - 影響市場（AI分析）: 市場全体
 - 影響業種（AI分析）: 情報通信・生成AI
@@ -2233,7 +2232,7 @@ NYダウ上昇
 
 ### 8位 ★★★★★ [From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026](https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html)
 - 出典（事実）: CNBC Markets
-- 理由（AI分析）: テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。
+- 理由（AI分析）: テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。48時間超の記事ですが、影響期間の長いイベントのため鮮度減点は適用していません。
 - 影響市場（AI分析）: 市場全体
 - 影響業種（AI分析）: 情報通信・生成AI
 - 営業トーク: 「「情報通信・生成AI」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
@@ -2273,9 +2272,9 @@ NYダウ上昇
 **関連見出し（事実）:**
 - [オープンAI 開発一時中断 AIみずからサイバー攻撃実行のおそれ](http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html) — NHKニュース 経済
 - [AI is accelerating cyberattacks. The playbook looks familiar](https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html) — CNBC Top News
+- [An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027](https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html) — CNBC Top News
 - [Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann](https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html) — CNBC Top News
 - [Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes](https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html) — CNBC Top News
-- [From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026](https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html) — CNBC Markets
 
 ### 第2位: 円高　★★★☆☆
 - **今強い理由（AI分析）:** 本日一部円高に関する報道が出ており、輸出関連企業の収益への懸念が意識されやすい状況です。
@@ -2312,7 +2311,7 @@ NYダウ上昇
 
 ### 第2位: 金融　★★★☆☆
 **追い風（事実）:**
-該当なし（取得不可または該当ニュースなし）。
+- [金利上昇 住み替え巡る相談急増か](https://news.yahoo.co.jp/pickup/6607675?source=rss) — Yahoo!ニュース 経済
 
 **逆風（事実）:**
 - [米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む](http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html) — NHKニュース 経済
@@ -2320,7 +2319,7 @@ NYダウ上昇
 **関連銘柄（事実）:**
 三菱UFJフィナンシャル・グループ（-21.00 (-0.69%)）
 
-**営業トーク（AI分析）:** 「本日は金融に逆風のニュースが目立ちます」
+**営業トーク（AI分析）:** 「本日の金融関連ニュースは強弱まちまちです」
 
 ### 第3位: 資源・エネルギー　★★★☆☆
 **追い風（事実）:**
@@ -2405,8 +2404,8 @@ NYダウ上昇
 直近値: 3,040.00 / 前日比: -21.00 (-0.69%)（事実）
 
 - **短期（AI分析）:** 前日比-21.00 (-0.69%)。 本日、個別の関連見出しは確認されませんでした。
-- **中期（AI分析）:** 業種「金融」に逆風のニュースが多く、上値の重い展開になる可能性があります。
-- **長期（AI分析）:** 「金融」への逆風が続く場合、長期的な戦略の見直しが材料視される可能性があります。
+- **中期（AI分析）:** 業種「金融」の見出しは強弱まちまちで、方向感がはっきりしません。
+- **長期（AI分析）:** 「金融」の方向感が定まるまでは、長期見解も中立的に捉えるのが妥当と考えられます。
 
 **米国株TOP10:**
 
@@ -2565,7 +2564,7 @@ NYダウ上昇
 | トヨタ自動車（7203.T） | ★★★☆☆ | 前日比下落、個別の材料は確認されませんでした。 |
 | ソニーグループ（6758.T） | ★★★☆☆ | 前日比下落、個別の材料は確認されませんでした。 |
 | ソフトバンクグループ（9984.T） | ★★★★☆ | 業種「情報通信・生成AI」は強弱まちまちです。 |
-| 三菱UFJフィナンシャル・グループ（8306.T） | ★★★☆☆ | 業種「金融」に逆風の動きがあります。 |
+| 三菱UFJフィナンシャル・グループ（8306.T） | ★★★☆☆ | 業種「金融」は強弱まちまちです。 |
 | 日立製作所（6501.T） | ★★★☆☆ | 前日比上昇、個別の材料は確認されませんでした。 |
 | 東京エレクトロン（8035.T） | ★★★★☆ | 前日比下落、個別の材料は確認されませんでした。 |
 | リクルートホールディングス（6098.T） | ★★★☆☆ | 業種「情報通信・生成AI」は強弱まちまちです。 |
@@ -2633,10 +2632,10 @@ NYダウ上昇
 直近値: 3,040.00 / 前日比: -21.00 (-0.69%)（事実）
 
 - **今日の材料（AI分析）:** 前日比-21.00 (-0.69%)。 本日、個別の関連見出しは確認されませんでした。
-- **今後1週間（AI分析）:** 業種「金融」に逆風のニュースが多く、上値の重い展開になる可能性があります。（参考: 決算発表予定 2027-02-04）
-- **今後1か月（AI分析）:** 「金融」への逆風が続く場合、1か月程度のスパンでも軟調な推移になる可能性があります。（参考: 決算発表予定 2027-02-04）
-- **長期評価（AI分析）:** 「金融」への逆風が続く場合、長期的な戦略の見直しが材料視される可能性があります。
-- **リスク（AI分析）:** 業種「金融」への逆風ニュースが優勢なため、想定より弱い展開になるリスクがあります。
+- **今後1週間（AI分析）:** 業種「金融」の見出しは強弱まちまちで、方向感がはっきりしません。（参考: 決算発表予定 2027-02-04）
+- **今後1か月（AI分析）:** 「金融」の方向感がはっきりするまでは、1か月程度の見通しも中立的に捉えるのが妥当と考えられます。（参考: 決算発表予定 2027-02-04）
+- **長期評価（AI分析）:** 「金融」の方向感が定まるまでは、長期見解も中立的に捉えるのが妥当と考えられます。
+- **リスク（AI分析）:** 現時点で突出したリスク要因は確認されていませんが、相場全体の急変には留意が必要です。
 
 ### 日立製作所（6501.T）
 直近値: 5,897.00 / 前日比: +20.00 (+0.34%)（事実）
@@ -2887,11 +2886,11 @@ NYダウ上昇
 ### 第3位: ソフトバンクグループ（9984.T）
 **理由（AI分析）:** 業種「情報通信・生成AI」の関連銘柄として選出されていますが、本日時点では追い風・逆風が拮抗しており、慎重な見極めが必要です。
 
-### 第4位: 日立製作所（6501.T）
-**理由（AI分析）:** 日立製作所は本日時点で明確な業種シグナルが確認されませんでしたが、ウォッチリスト銘柄として長期候補に含めています。
+### 第4位: 三菱UFJフィナンシャル・グループ（8306.T）
+**理由（AI分析）:** 業種「金融」の関連銘柄として選出されていますが、本日時点では追い風・逆風が拮抗しており、慎重な見極めが必要です。
 
-### 第5位: 東京エレクトロン（8035.T）
-**理由（AI分析）:** 東京エレクトロンは本日時点で明確な業種シグナルが確認されませんでしたが、ウォッチリスト銘柄として長期候補に含めています。
+### 第5位: 日立製作所（6501.T）
+**理由（AI分析）:** 日立製作所は本日時点で明確な業種シグナルが確認されませんでしたが、ウォッチリスト銘柄として長期候補に含めています。
 
 ---
 ## 21. 今日電話すべき顧客　★★★☆☆
@@ -2922,21 +2921,21 @@ NYダウ上昇
 
 ### 若年層
 - **理由（AI分析）:** 『AI』のような話題性のあるテーマが注目されており、投資を始める・続けるきっかけとして関心を持っていただきやすい局面と考えられます。
-- **話題（AI分析）:** 少額投資・積立投資の始め方、『資源・エネルギー』のような成長テーマ
+- **話題（AI分析）:** 少額投資・積立投資の始め方、『金融』のような成長テーマ
 - **営業トーク例:** 「少額から始められる積立投資について、一度お話しさせていただけますでしょうか。」
 
 ---
 ## 22. 営業準備　★★★☆☆
 ### 社長向け一言（30秒で話せる内容）
 
-- 資源・エネルギー関連が注目されています
+- 金融関連が注目されています
 - ドル円（161.81円）の変動が企業業績へ影響します
 - 金利動向が設備投資判断へ影響する可能性があります
 
 ### 富裕層向け話題
 
 - 為替（米ドル/円161.81円）の水準は、外貨建て資産の話題にもつながります。
-- 「資源・エネルギー」のような成長テーマは、資産形成の話題として取り上げやすい分野です。
+- 「金融」のような成長テーマは、資産形成の話題として取り上げやすい分野です。
 - NISA枠の活用状況を確認する良いタイミングかもしれません。
 - 相続・事業承継のご相談も、資産全体を棚卸しするきっかけになります。
 
@@ -2949,9 +2948,9 @@ NYダウ上昇
 
 ### 今日の雑談（相場以外の公開ニュース）
 
-- 「JALとANAの計89便欠航 大雪影響」（Yahoo!ニュース トピックス）
-- 「日本海側中心に平地でも大雪 警戒」（Yahoo!ニュース トピックス）
-- 「開発に希少種保全の配慮義務 方針」（Yahoo!ニュース トピックス）
+- 「JALとANA計117便欠航 大雪影響」（Yahoo!ニュース トピックス）
+- 「揺れるいのちの党 離党届ラッシュ」（Yahoo!ニュース トピックス）
+- 「後発地震注意情報 経験どう生かす」（Yahoo!ニュース トピックス）
 
 ### 想定質問
 
@@ -2960,7 +2959,7 @@ NYダウ上昇
 - **Q. 古河電工はまだ買える？**
   A. 古河電工の直近値は1,973.00（前日比-45.00 (-2.23%)）です。個別の売買判断はご自身の責任でご確認ください。
 - **Q. 日経平均は上がる？**
-  A. AIの見立てでは強気71%・普通-1%・弱気30%です。将来を断定するものではなく、あくまで参考情報です。
+  A. AIの見立てでは強気73%・普通-3%・弱気30%です。将来を断定するものではなく、あくまで参考情報です。
 - **Q. NISAって何？**
   A. 少額投資非課税制度の愛称。一定額までの投資利益が非課税になる制度です。
 - **Q. 今の相場は荒れてる？**
@@ -2993,7 +2992,7 @@ NYダウ上昇
 ---
 ## 24. 営業向けコメント　★★★☆☆
 ### 法人社長向け
-為替は米ドル/円161.81円、米金利は5.03%付近で推移しており、資金調達コストや輸出入採算への影響が注目されています。『資源・エネルギー』関連の話題が業界動向として意識されています。経営判断の参考として、引き続き為替・金利の水準を確認したい局面です。
+為替は米ドル/円161.81円、米金利は5.03%付近で推移しており、資金調達コストや輸出入採算への影響が注目されています。『金融』関連の話題が業界動向として意識されています。経営判断の参考として、引き続き為替・金利の水準を確認したい局面です。
 
 ### 富裕層向け
 為替（米ドル/円161.81円）と米金利（5.03%）の組み合わせは、資産全体の通貨・金利エクスポージャーを見直すきっかけになる可能性があります。『AI』のような構造的テーマも話題になっています。短期の値動きよりも、資産配分・分散の観点から相場環境を確認したい局面です。
@@ -3011,7 +3010,7 @@ NISA（少額投資非課税制度）は、一定額までの投資利益が非�
 NYダウは前日比+432.69 (+0.86%)で推移しています。『AI』関連のテーマが引き続き注目されています。米金利・インフレ動向とあわせて、値動きの背景を確認したい局面です。
 
 ### 日本株に関心がある顧客向け
-日経平均は60,245.04付近で推移しており、為替（米ドル/円161.81円）の動向が輸出関連株を中心に意識されやすい状況です。業種では『資源・エネルギー』が注目されています。業種ごとの追い風・逆風のバランスを確認したい局面と考えられます。
+日経平均は60,245.04付近で推移しており、為替（米ドル/円161.81円）の動向が輸出関連株を中心に意識されやすい状況です。業種では『金融』が注目されています。業種ごとの追い風・逆風のバランスを確認したい局面と考えられます。
 
 （いずれも情報整理を目的としたトーク例であり、断定的な将来予測・投資助言ではありません。）
 ---
@@ -3020,7 +3019,7 @@ NYダウは前日比+432.69 (+0.86%)で推移しています。『AI』関連の
 為替（米ドル/円161.81円）と米金利（5.03%）の水準は、外貨建て資産や資産全体の通貨・金利エクスポージャーを見直す話題につながる可能性があります。『AI』のような構造的テーマも話題になっています。短期の値動きよりも、資産配分・分散の観点から相場環境を確認したい局面です。
 
 ### 法人のお客様向け
-為替は米ドル/円161.81円、米金利は5.03%付近で推移しており、輸出入採算や資金調達コストへの影響が注目されています。業界動向として『資源・エネルギー』が話題になっています。法人のお客様には、為替・金利のヘッジや資金計画を確認したい局面としてお伝えできます。
+為替は米ドル/円161.81円、米金利は5.03%付近で推移しており、輸出入採算や資金調達コストへの影響が注目されています。業界動向として『金融』が話題になっています。法人のお客様には、為替・金利のヘッジや資金計画を確認したい局面としてお伝えできます。
 
 ### NISAご利用のお客様向け
 本日の日経平均は60,245円付近、為替は米ドル/円161.81円という状況です。NISA（少額投資非課税制度）をご活用中のお客様には、短期の値動きに一喜一憂せず、長期・積立・分散という基本方針を確認いただきたい局面とお伝えできます。個別商品のご提案ではなく、制度活用状況の確認としてご案内ください。
@@ -3035,24 +3034,24 @@ NYダウは前日比+432.69 (+0.86%)で推移しています。『AI』関連の
 ---
 ## 26. 朝会コメント　★★★☆☆
 ### 30秒バージョン
-おはようございます。本日の相場は強気71%、弱気30%と見立てています。最重要ニュースは「China to speed up AI data rules and build national data market」です。
+おはようございます。本日の相場は強気73%、弱気30%と見立てています。最重要ニュースは「An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for …
 
 ### 1分バージョン
-おはようございます。本日の相場は強気71%・中立-1%・弱気30%と見立てています。NYダウが前日比+0.86%と上昇したこと、VIX指数が14.82と落ち着いた水準にあること、業種別ニュースで逆風（1件）が追い風（0件）を上回っていること、為替が円安方向に動いていることなどから、上記の配分が想定されます。注目ニュースとして「China to speed up AI data rules and build national data market」が挙げられ、テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。
+おはようございます。本日の相場は強気73%・中立-3%・弱気30%と見立てています。NYダウが前日比+0.86%と上昇したこと、VIX指数が14.82と落ち着いた水準にあること、為替が円安方向に動いていることなどから、上記の配分が想定されます。注目ニュースとして「An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027」が挙げられ、テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。
 
 ### 3分バージョン
-おはようございます。本日の朝会コメントをお伝えします。本日の相場シナリオは、強気71%・中立-1%・弱気30%です。NYダウが前日比+0.86%と上昇したこと、VIX指数が14.82と落ち着いた水準にあること、業種別ニュースで逆風（1件）が追い風（0件）を上回っていること、為替が円安方向に動いていることなどから、上記の配分が想定されます。強気シナリオの理由としては、NYダウが底堅く推移していること、VIX指数が落ち着いていることなどが続けば、上値を試す展開もあり得ると考えられます。一方で弱気シナリオの理由としては、業種別の逆風ニュースが優勢であることなどを踏まえると、下押しリスクも意識される可能性があります。注目ニュースとして「China to speed up AI data rules and build national data market」があり、テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。注目ニュースとして「‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?」があり、テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
+おはようございます。本日の朝会コメントをお伝えします。本日の相場シナリオは、強気73%・中立-3%・弱気30%です。NYダウが前日比+0.86%と上昇したこと、VIX指数が14.82と落ち着いた水準にあること、為替が円安方向に動いていることなどから、上記の配分が想定されます。強気シナリオの理由としては、NYダウが底堅く推移していること、VIX指数が落ち着いていることなどが続けば、上値を試す展開もあり得ると考えられます。一方で弱気シナリオの理由としては、一部に不透明な材料が残っていることなどを踏まえると、下押しリスクも意識される可能性があります。注目ニュースとして「An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027」があり、テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。注目ニュースとして「‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?」があり、テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
 
 ---
 ## 27. 今日の会話ネタ　★★★☆☆
 1. 最近の株式市場は落ち着いた雰囲気のようですね（VIX指数 14.82）。
 2. 今、「AI」の話題がニュースでよく取り上げられていますね。
-3. 今日は「JALとANAの計89便欠航 大雪影響」というニュースが話題になっています。
+3. 今日は「JALとANA計117便欠航 大雪影響」というニュースが話題になっています。
 
 ---
 ## 28. 想定質問と回答例　★★★☆☆
 **Q. 日経平均はまだ上がりますか？**
-A. AIの機械的な見立てでは強気71%・中立-1%・弱気30%です。将来を断定するものではなく、あくまで情報整理としての参考値とお考えください。
+A. AIの機械的な見立てでは強気73%・中立-3%・弱気30%です。将来を断定するものではなく、あくまで情報整理としての参考値とお考えください。
 
 **Q. 円安は続きますか？**
 A. 現在は米ドル/円161.81円付近です。米10年金利（5.03%）との金利差が引き続き注目材料とされています。為替の先行きを断定することはできず、金融政策や金利動向を確認したい局面です。
@@ -3061,7 +3060,7 @@ A. 現在は米ドル/円161.81円付近です。米10年金利（5.03%）との
 A. 直近値は141.83（前日比+1.02 (+0.72%)）です。半導体・AI関連の話題が注目されている局面です。個別銘柄の先行きを断定することはできず、業績や需給の動向を確認したい局面です。
 
 **Q. 日本株で今見るべき業種は？**
-A. 本日のニュースからは『資源・エネルギー』への追い風・逆風の材料が比較的多く確認されています。特定の業種を推奨するものではなく、材料の多寡から確認したい業種として参考にしてください。
+A. 本日のニュースからは『金融』への追い風・逆風の材料が比較的多く確認されています。特定の業種を推奨するものではなく、材料の多寡から確認したい業種として参考にしてください。
 
 **Q. NISAで何を買えばいいですか？**
 A. 特定の商品名を挙げてお勧めすることはできません。一般的には、長期・積立・分散といった基本的な考え方が紹介されることが多く、ご自身の目的やリスク許容度に応じて金融機関・専門家にご相談いただくことをお勧めします。
@@ -3111,7 +3110,7 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 
 ---
 ## 30. AIまとめ　★★☆☆☆
-> 本日の相場は強気71%・普通-1%・弱気30%と見立てています。「資源・エネルギー」は追い風・逆風が拮抗しており、方向感を見極める局面です。テーマとしては「AI」が注目されています。いずれも公開情報に基づく機械的な考察であり、投資助言ではない点にご留意ください。
+> 本日の相場は強気73%・普通-3%・弱気30%と見立てています。「金融」は追い風・逆風が拮抗しており、方向感を見極める局面です。テーマとしては「AI」が注目されています。いずれも公開情報に基づく機械的な考察であり、投資助言ではない点にご留意ください。
 
 ---
 ## 31. 引用　★★☆☆☆
@@ -3175,14 +3174,14 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [Yahoo Finance](https://finance.yahoo.com/quote/KLAC)
 
 ### ニュース見出し
-- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607661?source=rss)
-- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607647?source=rss)
+- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607680?source=rss)
+- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607669?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607638?source=rss)
+- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607675?source=rss)
+- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607686?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607656?source=rss)
-- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607608?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607664?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607665?source=rss)
-- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607642?source=rss)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015199771000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015199891000.html)
@@ -3191,9 +3190,9 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199591000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199721000.html)
-- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce)
+- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video)
@@ -3201,12 +3200,12 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video)
 - [CNBC Top News](https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html)
+- [CNBC Top News](https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html)
+- [CNBC Top News](https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html)
-- [CNBC Top News](https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html)
-- [CNBC Top News](https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html)
 - [CNBC Markets](https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html)
 - [CNBC Markets](https://www.cnbc.com/2026/12/23/pce-inflation-november.html)
 - [CNBC Markets](https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html)
@@ -3239,14 +3238,14 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/germany-flash-services-pmi-falls-to-9-month-low-of-49-4-5e5d2763?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/powell-says-labor-market-not-a-source-of-significant-inflation-pressure-cc3b1297?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/feds-powell-says-rate-cut-on-the-table-as-soon-as-september-f3f7c8f2?mod=mw_rss_realtimeheadlines)
+- [Investing.com News](https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071)
+- [Investing.com News](https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136)
+- [Investing.com News](https://www.investing.com/news/economy-news/ethiopia-rejects-claims-of-rsf-attacks-launched-from-its-territory-5104135)
+- [Investing.com News](https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134)
+- [Investing.com News](https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127)
 - [Investing.com News](https://www.investing.com/news/economy-news/south-korea-starts-nuclear-submarine-design-work-5104132)
 - [Investing.com News](https://www.investing.com/news/economy-news/us-navy-warship-spotted-off-cuba-coast-amid-rising-tensions--report-5104131)
 - [Investing.com News](https://www.investing.com/news/commodities-news/south-korea-to-begin-work-on-nuclearpowered-submarine-seeks-us-fuel-5104130)
-- [Investing.com News](https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129)
-- [Investing.com News](https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127)
-- [Investing.com News](https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115)
-- [Investing.com News](https://www.investing.com/news/economy-news/britain-to-ban-unlicensed-gambling-sponsorships-from-august-2027-5104125)
-- [Investing.com News](https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings)
@@ -3280,14 +3279,14 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [CoinTelegraph](https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607661?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607655?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607643?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607663?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607662?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607664?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607680?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607679?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607660?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607684?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607683?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607686?source=rss)
 - [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607665?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607653?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607678?source=rss)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html)
