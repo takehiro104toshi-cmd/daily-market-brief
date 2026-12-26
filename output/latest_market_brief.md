@@ -1,4 +1,4 @@
-# Market Intelligence System v4 — 朝レポート 2026年12月26日
+# Market Intelligence System v4 — 朝レポート 2026年12月27日
 
 > **本レポートについて:** 「事実」は公開情報の実データ、「AI分析」はルールベースの機械的な考察（ANTHROPIC_API_KEY設定時はClaudeによる文章の磨き上げを含む）です。生成AIによる断定的な将来予測ではなく、投資助言ではありません。社外秘資料・有料記事の本文・ログインが必要な情報は使用していません。データを取得できなかった項目は空欄にせず「取得不可」と明記します。
 
@@ -2167,7 +2167,7 @@ NYダウ上昇
 | ドル指数（DXY） | 106.06 | -0.29% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/DX-Y.NYB) |
 | WTI原油先物 | 80.93 | -0.44% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/CL=F) |
 | 金先物（ゴールド） | 3,646.70 | +0.78% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/GC=F) |
-| ビットコイン | 49,334.97 | -1.05% | ★★☆ | [🔗](https://finance.yahoo.com/quote/BTC-USD) |
+| ビットコイン | 49,280.07 | -1.16% | ★★☆ | [🔗](https://finance.yahoo.com/quote/BTC-USD) |
 
 ---
 ## 11. 為替・金利　★★★★☆
@@ -2238,19 +2238,19 @@ NYダウ上昇
 - 影響業種（AI分析）: 情報通信・生成AI
 - 営業トーク: 「「情報通信・生成AI」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
 
-### 9位 ★★★★★ [金利上昇 住み替え巡る相談急増か](https://news.yahoo.co.jp/pickup/6607675?source=rss)
+### 9位 ★★★★★ [Russian LNG Rushes to Make It to EU Before Looming Import Ban](https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban)
+- 出典（事実）: Bloomberg Markets(見出し)
+- 理由（AI分析）: 業種「資源・エネルギー」に関連するため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
+- 影響市場（AI分析）: 市場全体
+- 影響業種（AI分析）: 資源・エネルギー
+- 営業トーク: 「「資源・エネルギー」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
+
+### 10位 ★★★★★ [金利上昇 住み替え巡る相談急増か](https://news.yahoo.co.jp/pickup/6607675?source=rss)
 - 出典（事実）: Yahoo!ニュース 経済
 - 理由（AI分析）: 業種「金融」に関連するため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
 - 影響市場（AI分析）: 金利
 - 影響業種（AI分析）: 金融
 - 営業トーク: 「「金融」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
-
-### 10位 ★★★★★ [NY外国為替市場 円高ドル安が進む 米雇用統計発表受け](http://www3.nhk.or.jp/news/html/20260807/k10015199721000.html)
-- 出典（事実）: NHKニュース 経済
-- 理由（AI分析）: テーマ「円高」に関連する、「為替」の因果チェーンに該当するため、重要度が高いと判断しました。48時間超の記事ですが、影響期間の長いイベントのため鮮度減点は適用していません。
-- 影響市場（AI分析）: 為替
-- 影響業種（AI分析）: 特定業種なし
-- 営業トーク: 「為替への影響が意識されており、値動きを確認したい局面です。」
 
 ---
 ## 13. 今日見るべき指標　★★★★☆
@@ -2949,9 +2949,9 @@ NYダウ上昇
 
 ### 今日の雑談（相場以外の公開ニュース）
 
-- 「日本海側中心に大雪 交通情報など」（Yahoo!ニュース トピックス）
-- 「「私的訓練」巡るアンケ 内容判明」（Yahoo!ニュース トピックス）
-- 「外国人の重要土地取得 都心に集中」（Yahoo!ニュース トピックス）
+- 「日本海側中心に大雪 情報まとめ」（Yahoo!ニュース トピックス）
+- 「自民道県連 パーティー開催大幅増」（Yahoo!ニュース トピックス）
+- 「雪遊び中に不明の3歳 死亡確認」（Yahoo!ニュース トピックス）
 
 ### 想定質問
 
@@ -3047,7 +3047,7 @@ NYダウは前日比+432.69 (+0.86%)で推移しています。『AI』関連の
 ## 27. 今日の会話ネタ　★★★☆☆
 1. 最近の株式市場は落ち着いた雰囲気のようですね（VIX指数 14.82）。
 2. 今、「AI」の話題がニュースでよく取り上げられていますね。
-3. 今日は「滞留対策 新千歳で到着便一部制限」というニュースが話題になっています。
+3. 今日は「麻生グループ企業姿勢 厳しい視線」というニュースが話題になっています。
 
 ---
 ## 28. 想定質問と回答例　★★★☆☆
@@ -3175,13 +3175,13 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [Yahoo Finance](https://finance.yahoo.com/quote/KLAC)
 
 ### ニュース見出し
-- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607700?source=rss)
-- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607669?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607721?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607675?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607686?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607656?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607664?source=rss)
+- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607736?source=rss)
+- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607735?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607665?source=rss)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015199771000.html)
@@ -3191,16 +3191,19 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199591000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199721000.html)
+- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video)
+- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban)
+- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video)
 - [CNBC Top News](https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html)
+- [CNBC Top News](https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html)
-- [CNBC Top News](https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html)
 - [CNBC Markets](https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html)
@@ -3219,6 +3222,7 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [WSJ Markets](https://www.wsj.com/articles/safe-haven-currencies-strengthen-amid-fears-over-global-tariffs-9964e17a?mod=rss_markets_main)
 - [WSJ Markets](https://www.wsj.com/articles/u-s-natural-gas-futures-fall-on-shifting-weather-forecasts-1ef3e457?mod=rss_markets_main)
 - [WSJ Markets](https://www.wsj.com/articles/building-products-distributor-qxo-launching-hostile-bid-for-beacon-de024410?mod=rss_markets_main)
+- [MarketWatch Top Stories](https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories)
 - [MarketWatch Top Stories](https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories)
 - [MarketWatch Top Stories](https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories)
 - [MarketWatch Top Stories](https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories)
@@ -3226,7 +3230,6 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [MarketWatch Top Stories](https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories)
 - [MarketWatch Top Stories](https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories)
 - [MarketWatch Top Stories](https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories)
-- [MarketWatch Top Stories](https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/elon-musk-in-a-post-on-x-says-some-of-his-trump-posts-went-too-far-and-that-he-regrets-them-90e73a6a?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/bank-of-england-decision-on-thursday-will-be-at-12-02-p-m-local-time-instead-of-12-p-m-due-to-ve-day-two-minutes-of-silence-1f6bed66?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/swiss-national-bank-cuts-interest-rates-by-a-half-point-to-0-5-ed1fce78?mod=mw_rss_realtimeheadlines)
@@ -3235,14 +3238,14 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/germany-flash-services-pmi-falls-to-9-month-low-of-49-4-5e5d2763?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/powell-says-labor-market-not-a-source-of-significant-inflation-pressure-cc3b1297?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/feds-powell-says-rate-cut-on-the-table-as-soon-as-september-f3f7c8f2?mod=mw_rss_realtimeheadlines)
-- [Investing.com News](https://www.investing.com/news/commodities-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-5104148)
+- [Investing.com News](https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150)
 - [Investing.com News](https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146)
+- [Investing.com News](https://www.investing.com/news/economic-indicators/us-fire-truck-maker-struggles-to-clear-backlog-despite-expansion-5104142)
+- [Investing.com News](https://www.investing.com/news/commodities-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-5104148)
 - [Investing.com News](https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140)
 - [Investing.com News](https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107)
-- [Investing.com News](https://www.investing.com/news/economic-indicators/us-fire-truck-maker-struggles-to-clear-backlog-despite-expansion-5104142)
 - [Investing.com News](https://www.investing.com/news/investment-ideas/how-investingpros-fair-value-called-gsls-62-rally-93CH-5104143)
 - [Investing.com News](https://www.investing.com/news/investment-ideas/investingpros-fair-value-called-cienas-43-drop-six-months-early-93CH-5104141)
-- [Investing.com News](https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings)
@@ -3276,14 +3279,14 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [CoinTelegraph](https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607694?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607712?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607713?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607730?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607734?source=rss)
 - [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607720?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607721?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607731?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607735?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607698?source=rss)
 - [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607725?source=rss)
 - [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607723?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607717?source=rss)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html)
