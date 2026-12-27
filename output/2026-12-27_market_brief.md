@@ -2166,7 +2166,7 @@ NYダウ上昇
 | ドル指数（DXY） | 106.06 | -0.29% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/DX-Y.NYB) |
 | WTI原油先物 | 80.63 | -0.81% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/CL=F) |
 | 金先物（ゴールド） | 3,651.50 | +0.91% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/GC=F) |
-| ビットコイン | 49,687.45 | +0.79% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/BTC-USD) |
+| ビットコイン | 49,758.29 | +0.93% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/BTC-USD) |
 
 ---
 ## 11. 為替・金利　★★★★☆
@@ -2948,9 +2948,9 @@ NYダウ上昇
 
 ### 今日の雑談（相場以外の公開ニュース）
 
-- 「能登イエロー 夫婦で過疎地照らす」（Yahoo!ニュース トピックス）
-- 「露が「挑発」 防衛強化を急ぐ欧州」（Yahoo!ニュース トピックス）
-- 「アルファベットの校名 込めた期待」（Yahoo!ニュース トピックス）
+- 「熊本地震5カ月 くらし再建道半ば」（Yahoo!ニュース トピックス）
+- 「年越しは荒天恐れ 正月は寒波予想」（Yahoo!ニュース トピックス）
+- 「新聞販売店火災 3人目の遺体発見」（Yahoo!ニュース トピックス）
 
 ### 想定質問
 
@@ -3046,7 +3046,7 @@ NYダウは前日比+432.69 (+0.86%)で推移しています。『AI』関連の
 ## 27. 今日の会話ネタ　★★★☆☆
 1. 最近の株式市場は落ち着いた雰囲気のようですね（VIX指数 14.82）。
 2. 今、「AI」の話題がニュースでよく取り上げられていますね。
-3. 今日は「麻生グループ企業姿勢 厳しい視線」というニュースが話題になっています。
+3. 今日は「大雪 新千歳で3900人一夜明かす」というニュースが話題になっています。
 
 ---
 ## 28. 想定質問と回答例　★★★☆☆
@@ -3174,6 +3174,7 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [Yahoo Finance](https://finance.yahoo.com/quote/KLAC)
 
 ### ニュース見出し
+- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607818?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607721?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607756?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607786?source=rss)
@@ -3181,7 +3182,6 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607774?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607793?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607736?source=rss)
-- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607735?source=rss)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015199771000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015199891000.html)
@@ -3238,6 +3238,7 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/germany-flash-services-pmi-falls-to-9-month-low-of-49-4-5e5d2763?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/powell-says-labor-market-not-a-source-of-significant-inflation-pressure-cc3b1297?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/feds-powell-says-rate-cut-on-the-table-as-soon-as-september-f3f7c8f2?mod=mw_rss_realtimeheadlines)
+- [Investing.com News](https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187)
 - [Investing.com News](https://www.investing.com/news/stock-market-news/ubs-names-top-small-and-midcap-biotech-picks-for-2027-5104186)
 - [Investing.com News](https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185)
 - [Investing.com News](https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183)
@@ -3245,7 +3246,6 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [Investing.com News](https://www.investing.com/news/economy-news/china-payment-accounts-hit-by-aiassisted-cyberattacks-caixin-reports-5104181)
 - [Investing.com News](https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179)
 - [Investing.com News](https://www.investing.com/news/stock-market-news/musk-says-spacex-to-give-two-shares-to-newly-claimed-child-accounts-5104178)
-- [Investing.com News](https://www.investing.com/news/economic-indicators/chinas-industrial-profits-rise-148-in-januarynovember-5104175)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings)
@@ -3279,14 +3279,14 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [CoinTelegraph](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607802?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607792?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607799?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607794?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607793?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607800?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607810?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607808?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607816?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607817?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607820?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607813?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607818?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607809?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607812?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607815?source=rss)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html)
