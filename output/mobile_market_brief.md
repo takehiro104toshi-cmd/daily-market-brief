@@ -8,11 +8,11 @@
 **日経平均の直近値は60,245.04円（前日比 -370.35 (-0.61%)）。**
 
 ## 2. 岡三ストラテジスト視点　★★★★★
-**An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027** ★★★☆☆
+**‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?** ★★★☆☆
 「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
 恩恵: 該当なし ／ 悪影響: 該当なし
 
-**‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?** ★★★☆☆
+**An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027** ★★★☆☆
 「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
 恩恵: 該当なし ／ 悪影響: 該当なし
 

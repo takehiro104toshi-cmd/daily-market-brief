@@ -40,7 +40,7 @@
 ## 📱 今日の5分要約
 
 ■今日の結論: 本日の相場は強気73%・普通-3%・弱気30%と見立てています。
-■重要ニュース3件: An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027／‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?／米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む
+■重要ニュース3件: ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?／An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027／米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む
 ■注目テーマ3つ: AI／円高／利上げ
 ■見るべき指数: 米ドル/…
 
@@ -52,7 +52,7 @@
 
 ---
 ## 2. AI Executive Summary　★★★★★
-### 1. 「An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027」（CNBC Top News）　★★★★★
+### 1. 「‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?」（MarketWatch Top Stories）　★★★★★
 - **理由（AI分析）:** テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
 - **日本株への影響（AI分析）:** ソフトバンクグループ・日本電信電話など「情報通信・生成AI」関連銘柄の材料として意識されています。
 - **ドル円への影響（AI分析）:** 為替への直接的な影響は限定的とみられます。
@@ -60,7 +60,7 @@
 - **恩恵銘柄:** 該当なし ／ **悪影響銘柄:** 該当なし
 - **営業トーク:** 「「情報通信・生成AI」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
 
-### 2. 「‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?」（MarketWatch Top Stories）　★★★★★
+### 2. 「An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027」（CNBC Top News）　★★★★★
 - **理由（AI分析）:** テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
 - **日本株への影響（AI分析）:** ソフトバンクグループ・日本電信電話など「情報通信・生成AI」関連銘柄の材料として意識されています。
 - **ドル円への影響（AI分析）:** 為替への直接的な影響は限定的とみられます。
@@ -78,8 +78,8 @@
 
 ---
 ## 3. 岡三ストラテジスト視点　★★★★★
-### 1. An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027　★★★☆☆
-- **ニュース:** 「An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027」（CNBC Top News）
+### 1. ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?　★★★☆☆
+- **ニュース:** 「‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?」（MarketWatch Top Stories）
 - **岡三ストラテジストならどう見るか:** 「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
 - **重要テーマ:** AI
 - **関連セクター:** 情報通信・生成AI
@@ -88,8 +88,8 @@
 - **営業で話すポイント:** 「「情報通信・生成AI」関連の値動きを確認しておきたい局面です。」
 - **重要度内訳（8軸）:** 市場インパクト2 ／ 継続性5 ／ 営業利用価値3 ／ 日本株影響度3 ／ 米国株影響度1 ／ 個別株へ展開できるか1 ／ テーマ株へ展開できるか3 ／ 今後数週間重要か5
 
-### 2. ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?　★★★☆☆
-- **ニュース:** 「‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?」（MarketWatch Top Stories）
+### 2. An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027　★★★☆☆
+- **ニュース:** 「An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027」（CNBC Top News）
 - **岡三ストラテジストならどう見るか:** 「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
 - **重要テーマ:** AI
 - **関連セクター:** 情報通信・生成AI
@@ -2167,7 +2167,7 @@ NYダウ上昇
 | ドル指数（DXY） | 106.06 | -0.29% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/DX-Y.NYB) |
 | WTI原油先物 | 80.93 | -0.44% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/CL=F) |
 | 金先物（ゴールド） | 3,646.70 | +0.78% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/GC=F) |
-| ビットコイン | 49,280.07 | -1.16% | ★★☆ | [🔗](https://finance.yahoo.com/quote/BTC-USD) |
+| ビットコイン | 49,256.07 | -1.20% | ★★☆ | [🔗](https://finance.yahoo.com/quote/BTC-USD) |
 
 ---
 ## 11. 為替・金利　★★★★☆
@@ -2182,15 +2182,15 @@ NYダウ上昇
 
 ---
 ## 12. 今日の重要ニュースランキング　★★★★☆
-### 1位 ★★★★★ [An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027](https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html) 🏆AIが本日最重要と判断
-- 出典（事実）: CNBC Top News
+### 1位 ★★★★★ [‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?](https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories) 🏆AIが本日最重要と判断
+- 出典（事実）: MarketWatch Top Stories
 - 理由（AI分析）: テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
 - 影響市場（AI分析）: 市場全体
 - 影響業種（AI分析）: 情報通信・生成AI
 - 営業トーク: 「「情報通信・生成AI」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
 
-### 2位 ★★★★★ [‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?](https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories)
-- 出典（事実）: MarketWatch Top Stories
+### 2位 ★★★★★ [An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027](https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html)
+- 出典（事実）: CNBC Top News
 - 理由（AI分析）: テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
 - 影響市場（AI分析）: 市場全体
 - 影響業種（AI分析）: 情報通信・生成AI
@@ -2205,7 +2205,7 @@ NYダウ上昇
 
 ### 4位 ★★★★★ [Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes](https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html)
 - 出典（事実）: CNBC Top News
-- 理由（AI分析）: テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。
+- 理由（AI分析）: テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。48時間超の記事ですが、影響期間の長いイベントのため鮮度減点は適用していません。
 - 影響市場（AI分析）: 市場全体
 - 影響業種（AI分析）: 情報通信・生成AI
 - 営業トーク: 「「情報通信・生成AI」関連は材料出尽くしや利益確定売りが入りやすい局面と考えられます。」
@@ -2949,9 +2949,9 @@ NYダウ上昇
 
 ### 今日の雑談（相場以外の公開ニュース）
 
-- 「日本海側中心に大雪 情報まとめ」（Yahoo!ニュース トピックス）
-- 「自民道県連 パーティー開催大幅増」（Yahoo!ニュース トピックス）
-- 「雪遊び中に不明の3歳 死亡確認」（Yahoo!ニュース トピックス）
+- 「新聞販売店から出火か 5人不明」（Yahoo!ニュース トピックス）
+- 「露が大規模攻撃準備か ウ側が警告」（Yahoo!ニュース トピックス）
+- 「日本海側中心に雪 車立ち往生警戒」（Yahoo!ニュース トピックス）
 
 ### 想定質問
 
@@ -3035,13 +3035,13 @@ NYダウは前日比+432.69 (+0.86%)で推移しています。『AI』関連の
 ---
 ## 26. 朝会コメント　★★★☆☆
 ### 30秒バージョン
-おはようございます。本日の相場は強気73%、弱気30%と見立てています。最重要ニュースは「An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for …
+おはようございます。本日の相場は強気73%、弱気30%と見立てています。最重要ニュースは「‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life…
 
 ### 1分バージョン
-おはようございます。本日の相場は強気73%・中立-3%・弱気30%と見立てています。NYダウが前日比+0.86%と上昇したこと、VIX指数が14.82と落ち着いた水準にあること、為替が円安方向に動いていることなどから、上記の配分が想定されます。注目ニュースとして「An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027」が挙げられ、テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。
+おはようございます。本日の相場は強気73%・中立-3%・弱気30%と見立てています。NYダウが前日比+0.86%と上昇したこと、VIX指数が14.82と落ち着いた水準にあること、為替が円安方向に動いていることなどから、上記の配分が想定されます。注目ニュースとして「‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?」が挙げられ、テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。
 
 ### 3分バージョン
-おはようございます。本日の朝会コメントをお伝えします。本日の相場シナリオは、強気73%・中立-3%・弱気30%です。NYダウが前日比+0.86%と上昇したこと、VIX指数が14.82と落ち着いた水準にあること、為替が円安方向に動いていることなどから、上記の配分が想定されます。強気シナリオの理由としては、NYダウが底堅く推移していること、VIX指数が落ち着いていることなどが続けば、上値を試す展開もあり得ると考えられます。一方で弱気シナリオの理由としては、一部に不透明な材料が残っていることなどを踏まえると、下押しリスクも意識される可能性があります。注目ニュースとして「An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027」があり、テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。注目ニュースとして「‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?」があり、テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
+おはようございます。本日の朝会コメントをお伝えします。本日の相場シナリオは、強気73%・中立-3%・弱気30%です。NYダウが前日比+0.86%と上昇したこと、VIX指数が14.82と落ち着いた水準にあること、為替が円安方向に動いていることなどから、上記の配分が想定されます。強気シナリオの理由としては、NYダウが底堅く推移していること、VIX指数が落ち着いていることなどが続けば、上値を試す展開もあり得ると考えられます。一方で弱気シナリオの理由としては、一部に不透明な材料が残っていることなどを踏まえると、下押しリスクも意識される可能性があります。注目ニュースとして「‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?」があり、テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。注目ニュースとして「An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027」があり、テーマ「AI」に関連する、業種「情報通信・生成AI」に関連する、継続性の高い構造的なテーマであるため、重要度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
 
 ---
 ## 27. 今日の会話ネタ　★★★☆☆
@@ -3177,12 +3177,12 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 ### ニュース見出し
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607721?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607675?source=rss)
-- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607686?source=rss)
+- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607756?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607656?source=rss)
+- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607745?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607664?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607736?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607735?source=rss)
-- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6607665?source=rss)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015199771000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015199891000.html)
@@ -3191,19 +3191,20 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199591000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199721000.html)
+- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut)
+- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video)
+- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027)
-- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video)
-- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video)
 - [CNBC Top News](https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html)
-- [CNBC Top News](https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html)
+- [CNBC Top News](https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html)
+- [CNBC Top News](https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html)
-- [CNBC Top News](https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html)
 - [CNBC Markets](https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html)
@@ -3222,14 +3223,14 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [WSJ Markets](https://www.wsj.com/articles/safe-haven-currencies-strengthen-amid-fears-over-global-tariffs-9964e17a?mod=rss_markets_main)
 - [WSJ Markets](https://www.wsj.com/articles/u-s-natural-gas-futures-fall-on-shifting-weather-forecasts-1ef3e457?mod=rss_markets_main)
 - [WSJ Markets](https://www.wsj.com/articles/building-products-distributor-qxo-launching-hostile-bid-for-beacon-de024410?mod=rss_markets_main)
-- [MarketWatch Top Stories](https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories)
-- [MarketWatch Top Stories](https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories)
-- [MarketWatch Top Stories](https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories)
-- [MarketWatch Top Stories](https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories)
+- [MarketWatch Top Stories](https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories)
 - [MarketWatch Top Stories](https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories)
+- [MarketWatch Top Stories](https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories)
+- [MarketWatch Top Stories](https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories)
+- [MarketWatch Top Stories](https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories)
+- [MarketWatch Top Stories](https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories)
 - [MarketWatch Top Stories](https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories)
-- [MarketWatch Top Stories](https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories)
-- [MarketWatch Top Stories](https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories)
+- [MarketWatch Top Stories](https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/elon-musk-in-a-post-on-x-says-some-of-his-trump-posts-went-too-far-and-that-he-regrets-them-90e73a6a?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/bank-of-england-decision-on-thursday-will-be-at-12-02-p-m-local-time-instead-of-12-p-m-due-to-ve-day-two-minutes-of-silence-1f6bed66?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/swiss-national-bank-cuts-interest-rates-by-a-half-point-to-0-5-ed1fce78?mod=mw_rss_realtimeheadlines)
@@ -3238,14 +3239,14 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/germany-flash-services-pmi-falls-to-9-month-low-of-49-4-5e5d2763?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/powell-says-labor-market-not-a-source-of-significant-inflation-pressure-cc3b1297?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/feds-powell-says-rate-cut-on-the-table-as-soon-as-september-f3f7c8f2?mod=mw_rss_realtimeheadlines)
-- [Investing.com News](https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150)
+- [Investing.com News](https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172)
+- [Investing.com News](https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173)
 - [Investing.com News](https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146)
-- [Investing.com News](https://www.investing.com/news/economic-indicators/us-fire-truck-maker-struggles-to-clear-backlog-despite-expansion-5104142)
-- [Investing.com News](https://www.investing.com/news/commodities-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-5104148)
-- [Investing.com News](https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140)
-- [Investing.com News](https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107)
-- [Investing.com News](https://www.investing.com/news/investment-ideas/how-investingpros-fair-value-called-gsls-62-rally-93CH-5104143)
-- [Investing.com News](https://www.investing.com/news/investment-ideas/investingpros-fair-value-called-cienas-43-drop-six-months-early-93CH-5104141)
+- [Investing.com News](https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169)
+- [Investing.com News](https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168)
+- [Investing.com News](https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167)
+- [Investing.com News](https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127)
+- [Investing.com News](https://www.investing.com/news/stock-market-news/canadas-rogers-communications-says-cyber-incident-hit-some-internet-tv-customers-5104164)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings)
@@ -3271,6 +3272,7 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [ECB Press Releases](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html)
 - [ECB Press Releases](https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html)
 - [ECB Press Releases](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html)
+- [CoinTelegraph](https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
@@ -3278,15 +3280,14 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [CoinTelegraph](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-- [CoinTelegraph](https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607730?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607734?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607720?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607731?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607735?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607698?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607725?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607723?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607760?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607753?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607746?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607761?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607762?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607755?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607763?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6607757?source=rss)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html)
