@@ -1,4 +1,4 @@
-# Morning Market Brief Mobile — 2027年01月01日
+# Morning Market Brief Mobile — 2027年01月02日
 
 > スマホでの閲覧に最適化した短縮版です。詳細は `latest_market_brief.md` をご覧ください。投資助言ではありません。
 
@@ -8,11 +8,11 @@
 **日経平均の直近値は61,060.46円（前日比 +304.65 (+0.50%)）。**
 
 ## 2. 岡三ストラテジスト視点　★★★★★
-**New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours** ★★★☆☆
+**OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1** ★★★☆☆
 「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
 恩恵: 該当なし ／ 悪影響: 該当なし
 
-**NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off** ★★★☆☆
+**Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis** ★★★☆☆
 「AI」というテーマの一環として、「情報通信・生成AI」関連への波及が意識されやすいニュースと考えられます。
 恩恵: 該当なし ／ 悪影響: 該当なし
 
@@ -31,7 +31,7 @@
 ### 🌍 Today's Future Signals ★★★★★
 今日世界で何が変化したかを、3分で最初に把握するブロックです。
 
-今日もっとも重要な変化: **AI**（Momentum 100/100・急加速）— 本日8件の関連見出しが確認されています、本日のExecutive Summary（最重要ニュース）にも関連しています、既存の因果チェーン（causal_rules）にも該当します、継続性の高い構造的テーマに位置づけられています、関連セクター・関連銘柄も確認できるため、サプライチェーンへの波及も期待しやすいと考えられます、Future Intelligenceのテーマ評価は★★★★★・急成長期です。
+今日もっとも重要な変化: **AI**（Momentum 100/100・急加速）— 本日7件の関連見出しが確認されています、本日のExecutive Summary（最重要ニュース）にも関連しています、既存の因果チェーン（causal_rules）にも該当します、継続性の高い構造的テーマに位置づけられています、関連セクター・関連銘柄も確認できるため、サプライチェーンへの波及も期待しやすいと考えられます、Future Intelligenceのテーマ評価は★★★★★・急成長期です。
 **AI** ★★★★★（急成長期 ／ 継続性: 高い）
 **為替** ★★★☆☆（成長初期 ／ 継続性: 中程度）
 **サイバーセキュリティ** ★★☆☆☆（黎明期 ／ 継続性: 中程度）
@@ -50,7 +50,7 @@ Catalyst［AI分析］: causal_rulesが示す押し上げ要因: AI関連の設�
 ### 🏭 Industry Intelligence ★★★★☆
 業界単位でどこに追い風が吹いているかを整理するブロックです。
 
-注目業界: AI（関連見出し8件）
+注目業界: AI（関連見出し7件）
 国家戦略メモ［AI分析］: 日本（AI分析: AI、半導体、防衛、GX、電力、人口減少、高齢化などの分野に政策関心が向かいやすいと考えられます。）
 
 ### 📈 Stock Intelligence ★★★★★
