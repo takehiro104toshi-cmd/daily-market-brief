@@ -2180,7 +2180,7 @@ NYダウ下落
 | ドル指数（DXY） | 107.44 | +0.41% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/DX-Y.NYB) |
 | WTI原油先物 | 取得不可 | 取得不可 | 取得不可 | [🔗](https://stooq.com/q/?s=cl.f) |
 | 金先物（ゴールド） | 取得不可 | 取得不可 | 取得不可 | [🔗](https://stooq.com/q/?s=gc.f) |
-| ビットコイン | 49,330.91 | -1.22% | ★★☆ | [🔗](https://finance.yahoo.com/quote/BTC-USD) |
+| ビットコイン | 49,426.22 | +0.21% | ★☆☆ | [🔗](https://finance.yahoo.com/quote/BTC-USD) |
 
 ---
 ## 11. 為替・金利　★★★★☆
@@ -2258,12 +2258,12 @@ NYダウ下落
 - 影響業種（AI分析）: 特定業種なし
 - 営業トーク: 「為替への影響が意識されており、値動きを確認したい局面です。」
 
-### 10位 ★★★☆☆ [大雪や強風影響 鉄道フライト情報](https://news.yahoo.co.jp/pickup/6608450?source=rss)
-- 出典（事実）: Yahoo!ニュース 経済
+### 10位 ★★★☆☆ [US raises tariff on Canadian autos, intensifying trade war](https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303)
+- 出典（事実）: Investing.com News
 - 理由（AI分析）: 本日のニュースの中で相対的に注目度が高いと判断しました。24時間以内の新しい記事です（鮮度加点）。
 - 影響市場（AI分析）: 市場全体
 - 影響業種（AI分析）: 特定業種なし
-- 営業トーク: 「「大雪や強風影響 鉄道フライト情報」は市場全体の地合いを確認する材料の一つと考えられます。」
+- 営業トーク: 「「US raises tariff on Canadian autos, intensifying trade war」は市場全体の地合いを確認する材料の一つと考えられます。」
 
 ---
 ## 13. 今日見るべき指標　★★★★☆
@@ -2983,9 +2983,9 @@ NYダウ下落
 
 ### 今日の雑談（相場以外の公開ニュース）
 
-- 「中継・能登地震3年 犠牲者追悼式」（Yahoo!ニュース トピックス）
-- 「能登地震3年 あなたの感じたこと」（Yahoo!ニュース トピックス）
-- 「大雪や強風影響 鉄道フライト情報」（Yahoo!ニュース トピックス）
+- 「日本海側 7日頃まで雪続く恐れ」（Yahoo!ニュース トピックス）
+- 「能登地震 観光再生へ期待と不安」（Yahoo!ニュース トピックス）
+- 「中国恒大の中核子会社が破産 報道」（Yahoo!ニュース トピックス）
 
 ### 想定質問
 
@@ -3214,9 +3214,9 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6608418?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6608413?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6608406?source=rss)
-- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6608331?source=rss)
-- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6608391?source=rss)
+- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6608461?source=rss)
 - [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6608372?source=rss)
+- [Yahoo!ニュース 経済](https://news.yahoo.co.jp/pickup/6608464?source=rss)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015199771000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260808/k10015199891000.html)
@@ -3225,6 +3225,7 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199591000.html)
 - [NHKニュース 経済](http://www3.nhk.or.jp/news/html/20260807/k10015199721000.html)
+- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal)
@@ -3232,15 +3233,14 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video)
 - [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears)
-- [Bloomberg Markets(見出し)](https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates)
 - [CNBC Top News](https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html)
+- [CNBC Top News](https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html)
+- [CNBC Top News](https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html)
 - [CNBC Top News](https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html)
-- [CNBC Top News](https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html)
-- [CNBC Top News](https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html)
 - [CNBC Markets](https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html)
 - [CNBC Markets](https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html)
 - [CNBC Markets](https://www.cnbc.com/2026/12/23/pce-inflation-november.html)
@@ -3273,14 +3273,14 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/germany-flash-services-pmi-falls-to-9-month-low-of-49-4-5e5d2763?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/powell-says-labor-market-not-a-source-of-significant-inflation-pressure-cc3b1297?mod=mw_rss_realtimeheadlines)
 - [MarketWatch RealTime Headlines](https://www.marketwatch.com/story/feds-powell-says-rate-cut-on-the-table-as-soon-as-september-f3f7c8f2?mod=mw_rss_realtimeheadlines)
+- [Investing.com News](https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303)
+- [Investing.com News](https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669)
+- [Investing.com News](https://www.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5109644)
+- [Investing.com News](https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642)
+- [Investing.com News](https://www.investing.com/news/economy-news/china-vows-countermeasures-over-us-car-ban-5109641)
+- [Investing.com News](https://www.investing.com/news/stock-market-news/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo-5108918)
 - [Investing.com News](https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638)
 - [Investing.com News](https://www.investing.com/news/stock-market-news/nio-says-dec-ev-deliveries-fall-26-93CH-5109637)
-- [Investing.com News](https://www.investing.com/news/stock-market-news/li-auto-december-deliveries-fall-6-93CH-5109636)
-- [Investing.com News](https://www.investing.com/news/stock-market-news/xpeng-says-dec-deliveries-jump-61-93CH-5109635)
-- [Investing.com News](https://www.investing.com/news/stock-market-news/anthropic-says-claude-unintentionally-sent-user-data-to-third-party-5109634)
-- [Investing.com News](https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633)
-- [Investing.com News](https://www.investing.com/news/insider-trading-news/sailpoint-director-james-hagan-sells-378450-in-common-stock-93CH-5109628)
-- [Investing.com News](https://www.investing.com/news/economy-news/new-trump-consumer-watchdog-rescinds-plan-to-slash-agency-workforce-email-says-5109068)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e)
 - [SEC Press Releases](https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings)
@@ -3314,14 +3314,14 @@ A. 特定の商品名を挙げてお勧めすることはできません。一�
 - [CoinTelegraph](https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 - [CoinTelegraph](https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6608449?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6608423?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6608450?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6608438?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6608440?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6608452?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6608444?source=rss)
-- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6608434?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6608453?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6608459?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6608472?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6608470?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6608461?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6608466?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6608469?source=rss)
+- [Yahoo!ニュース トピックス](https://news.yahoo.co.jp/pickup/6608462?source=rss)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html)
 - [NHKニュース 総合](http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html)
